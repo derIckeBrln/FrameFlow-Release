@@ -10,7 +10,7 @@ Eine leere Plattformliste im Release-Index bedeutet, dass es derzeit für diese 
 
 ## Ubuntu 26.04
 
-Die signierte APT-Quelle enthält FrameFlow für amd64, den Controller-Proxy für amd64 und arm64 sowie MediaServer für amd64. Nach einmaligem Einrichten folgen Aktualisierungen über die normale Ubuntu-Paketverwaltung.
+Die signierte APT-Quelle enthält FrameFlow für amd64 und arm64, den Controller-Proxy für amd64 und arm64 sowie MediaServer für amd64. Nach einmaligem Einrichten folgen Aktualisierungen über die normale Ubuntu-Paketverwaltung.
 
 1. [Öffentlichen APT-Schlüssel herunterladen](https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg) und als `/usr/share/keyrings/frameflow-archive-keyring.gpg` installieren.
 2. [APT-Quelldatei laden](https://derickebrln.github.io/FrameFlow-Release/FrameFlow.sources) und in `/etc/apt/sources.list.d/` ablegen.
