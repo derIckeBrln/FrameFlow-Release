@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://derickebrln.github.io/FrameFlow-Release/apt/
+Suites: resolute
+Components: main
+Signed-By: /usr/share/keyrings/frameflow-archive-keyring.gpg

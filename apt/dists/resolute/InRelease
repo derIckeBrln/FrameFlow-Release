@@ -1,0 +1,44 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: resolute
+Components: main
+Date: Thu, 17 Dec 2026 23:01:24 +0000
+Label: FrameFlow
+Origin: FrameFlow
+Suite: resolute
+MD5Sum:
+ fca5b09e689fc355cb212394ea1fc138             3004 main/binary-amd64/Packages
+ 3a9936f48d0369d89889d3a9c6ce24d9             1316 main/binary-amd64/Packages.gz
+ 6eb1dccc2e5b3842e6cc8c97d40b6e6c              731 main/binary-arm64/Packages
+ 279b9ce67a79c67226f919e49f92b629              504 main/binary-arm64/Packages.gz
+SHA1:
+ f4d85b94f496d474bd626a117d772c7cc5af6a6e             3004 main/binary-amd64/Packages
+ b523a07e3772c70dd0bfa5a30bd8e4b1464972e0             1316 main/binary-amd64/Packages.gz
+ be1214320a22eafc0dbdfbbb72beb60f3acd4038              731 main/binary-arm64/Packages
+ 3720772b688ea737585b39e4c941e1a3c00a2766              504 main/binary-arm64/Packages.gz
+SHA256:
+ 37efd5904b0e3cd19f244dd983c263a379c4207b2eb6607375fb4332f19a8e39             3004 main/binary-amd64/Packages
+ a8556e9183a3cd3d0aad075c2f367a7e35bf4a8ddeacaf553f2f0f23a0a86b8d             1316 main/binary-amd64/Packages.gz
+ 726bee89f90dcf1becdeadaf00570cafb0784d3b1dfca4ceec7682fc6b298fda              731 main/binary-arm64/Packages
+ 15005099dc74e5510f989f7191dc4ff1846a00e82fdcd2b93116a847a5092918              504 main/binary-arm64/Packages.gz
+SHA512:
+ 9789041824813ad878bec62302a70f298cbfc3bdbb21fae52b2acdf3aaf2031a6dfdc4794330bf926d84cc5e175f5f34b03b782a0371240ce85123127677d370             3004 main/binary-amd64/Packages
+ ea244258d32a9a82135a88825ca7be7c7ddca420d388c4aabe0de523f984eaf58178b1af0d177f1cdfcb7d1f41769f5e421d33fef260637488c64589e487a567             1316 main/binary-amd64/Packages.gz
+ 422fc7ad61ee20c24734057b7b1fe464781a1dd2acc50e0e8dea7afba2a773b415eb7761fcde96b96d579c4446be43ce2e8573a6518ff5534e250a66b54db948              731 main/binary-arm64/Packages
+ e250fc1057cda05c6d2d521304747f20ab70b4030b580bbfd6c7195c4a9a6268de757baccca57481577e1f145425993539228a39999445424cc93c3e090292ac              504 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEcunUyfoWwfZbEv+RiGDCyKLXg8gFAmskacQACgkQiGDCyKLX
+g8hZUwwAsvkPy51UMJCB2QTtuzM1CD3c6QMV/Vl+x3MV5rN6pFFAAKFP9OcM5HCk
+CYFVtwatuyr/iuzQaju4ep0J3IITQavYIeKuiPrjiy52B15gTuyIKrxcjj2iwqrj
+kzAtfkl1OyLjLImeedH79QcMNB282dmNqTxSNnX/wLuJEELt0Z6Mq4IMvWPqsiKu
+laQw1hPYVyc7Daam4ePsfVGa1V3IqzjQvjzbRdtE/eFiPhrTRqw/SzfJtYtL6x31
+bv0ZASIuVhgVrKSYvXoxnWrCRX84ztCGF46DBqykTuk9IyANpiY9cDVvjcPPGPJt
+s6doQBc8SnJ+OMaT1z2eHRlwho4DCAoi/+E9vg4sfKjcbsarcsVesvzdddudngnl
+7nutNQHMwhWUJAhTgBUOCxTsrToHsCfXh4/URdVdOmCMskwng310x9KfTvORbM1Y
+nvI3Wbfvo2nfiYIsWFNmyA7OpCyFtx9p/nYleoPbKYWf34Mcg1XiBXLfHdpgnDD6
+y8fzHIaH
+=vuWV
+-----END PGP SIGNATURE-----
