@@ -10,6 +10,11 @@
       "sequence": 504,
       "version": "0.5.0-alpha.4",
       "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/frameflow_0.5.0.alpha.4-1_arm64.deb"
+    },
+    "android-arm64": {
+      "sequence": 504,
+      "version": "0.5.0-alpha.4",
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-android-arm64.apk"
     }
   }
 }
