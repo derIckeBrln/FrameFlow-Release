@@ -151,6 +151,10 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 [FrameFlow 0.5.0-alpha.4 für Android herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-android-arm64.apk). Android 9 oder neuer, Paket-ID `io.github.frameflow.app`. Die APK hat VersionCode 504 und ist mit dem dauerhaften FrameFlow-Release-Schlüssel signiert. Bei der manuellen Installation verlangt Android gegebenenfalls die Freigabe für diese Installationsquelle. Weitere kompatibel signierte Versionen können als Update installiert werden. Eine ältere Test-APK mit abweichender Signatur erfordert eine getrennte Migration der Benutzerdaten. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim [Alpha-4-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-alpha.4).
 
+## Windows x64
+
+[FrameFlow 0.5.0-alpha.4 für Windows x64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-windows-x64.zip). Das ZIP vollständig in einen eigenen Ordner entpacken und `frameflow.exe` starten. Die mitgelieferten DLLs und Plugins bleiben im selben Paketordner. Die App bietet Updates über den öffentlichen Releaseindex an. Die portable Vorabversion wurde unter Wine geprüft; native Windows-Abnahme und SDL-Controllerunterstützung stehen noch aus. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim Release.
+
 ## macOS (Apple Silicon)
 
 [FrameFlow 0.5.0-alpha.4 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg). DMG öffnen und FrameFlow.app nach Programme ziehen. Die Vorabversion ist ad-hoc signiert. Eine Apple-Developer-ID-Signatur und Notarisierung stehen noch aus; die macOS-Sicherheitseinstellungen können den Start einer solchen Vorabversion blockieren. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim Release. Updates werden aus dem öffentlichen Releaseindex angeboten.

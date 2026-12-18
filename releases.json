@@ -20,6 +20,11 @@
       "sequence": 504,
       "version": "0.5.0-alpha.4",
       "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg"
+    },
+    "windows-x86_64": {
+      "sequence": 504,
+      "version": "0.5.0-alpha.4",
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-windows-x64.zip"
     }
   }
 }
