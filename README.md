@@ -6,7 +6,7 @@
 
 FrameFlow für native Installationen liest den öffentlichen Release-Index `releases.json` und bietet bei Bedarf den passenden Download an. Ein Flatpak bezieht Updates über seine konfigurierte Flatpak-Quelle. Installierte Android-APKs können über ein neueres, kompatibel signiertes Paket aktualisiert werden.
 
-Der Release-Index verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Der [FrameFlow-Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.2) enthält Android ARM64, Windows x64 und Ubuntu 26.04 amd64. Weitere Plattformen folgen nach ihrer jeweiligen Paketprüfung. Für Ubuntu ARM64 bleibt Beta1 vorerst verfügbar, für Flatpak die korrigierte Beta-1-Paketrevision 1 und für macOS Alpha4.
+Der Release-Index verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Der [FrameFlow-Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.2) enthält Android ARM64, Windows x64 und Ubuntu 26.04 amd64/arm64. Für Flatpak bleibt vorerst die korrigierte Beta-1-Paketrevision 1 und für macOS Alpha4 verfügbar.
 
 ## Offline-Kartenpakete
 
@@ -19,7 +19,7 @@ Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweilig
 
 ## Ubuntu 26.04
 
-Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.2 für amd64 und Beta1 für arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.1 für amd64.
+Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.2 für amd64 und arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.1 für amd64.
 
 ### Paketquelle einrichten
 
