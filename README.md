@@ -19,7 +19,7 @@ Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweilig
 
 ## Ubuntu 26.04
 
-Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.1 für amd64, Alpha4 für arm64, FrameFlow-Relay für amd64 und arm64 sowie MediaServer für amd64.
+Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.1 für amd64, Alpha4 für arm64, FrameFlow-Relay für amd64 und arm64 sowie MediaServer 0.1.0-beta.1 für amd64.
 
 ### Paketquelle einrichten
 
@@ -78,7 +78,7 @@ sudo apt install frameflow-relay
 
 ## Debian 12 und Debian 13 (MediaServer)
 
-Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Die APT-Quelle wählt automatisch das passende Paket.
+Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Beta 1 ist bereits für amd64 verfügbar. Für arm64 bleibt bis zur Beta-Freigabe Alpha3 im APT-Kanal, der automatisch das passende Paket wählt.
 
 ### Debian 12 (bookworm)
 
@@ -120,6 +120,21 @@ sudo apt install ffmpeg
 
 ### MediaServer konfigurieren und als Dienst starten
 
+Beta 1 stellt eine lokale Verwaltungsoberfläche bereit. Im Terminal, beispielsweise auf einem Headless-Linux-System mit einer regulären SSH-Sitzung, verwendest du:
+
+```sh
+sudo frameflow-media-admin --system
+```
+
+Für eine eigene portable Konfiguration stehen Terminal- und Desktop-Oberfläche zur Verfügung:
+
+```sh
+frameflow-media-admin --config /absoluter/pfad/config.json
+frameflow-media-admin-gui --config /absoluter/pfad/config.json
+```
+
+Die Verwaltung unterstützt mehrere getrennte Medienfreigaben, Ordnerfilter, Geräteeinladungen und Widerruf. Die Programme öffnen keinen Verwaltungsport. Aktivierte Quellen stehen den gekoppelten Clients nach dem Dienstneustart zur Auswahl.
+
 Das MediaServer-Paket liefert eine Konfigurationsdatei, einen systemd-Dienst und ein separates Dienstkonto aus. Die Einrichtungsanleitung liegt lokal unter `/usr/share/doc/frameflow-media-server/INSTALL.md`.
 
 ```sh
@@ -145,7 +160,7 @@ Eine Einmaleinladung für einen neuen Client erzeugst du mit:
 sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --approve-device "Gerät"
 ```
 
-Der [MediaServer-Alpha-3-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-alpha.3) enthält auch ein Windows-x64-ZIP und die dazugehörigen Drittanbieterquellen.
+Der [MediaServer-Beta-1-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.1) enthält auch ein Windows-x64-ZIP mit den beiden lokalen Verwaltungsprogrammen und die dazugehörigen Drittanbieterquellen.
 
 ### Pakete aktualisieren (Ubuntu und Debian)
 
