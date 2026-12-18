@@ -19,7 +19,7 @@ Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweilig
 
 ## Ubuntu 26.04
 
-Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.2 für amd64 und arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.1 für amd64.
+Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.2 für amd64 und arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.3 für amd64.
 
 ### Paketquelle einrichten
 
@@ -78,7 +78,7 @@ sudo apt install frameflow-relay
 
 ## Debian 12 und Debian 13 (MediaServer)
 
-Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Beta 1 ist für amd64 und arm64 verfügbar. Die APT-Quelle wählt automatisch das passende Paket.
+Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Beta 3 ist auf beiden Debian-Versionen für amd64 verfügbar; für arm64 bleibt Beta 1 bis zur Freigabe der aktualisierten Pakete verfügbar. Die APT-Quelle wählt automatisch das passende Paket.
 
 ### Debian 12 (bookworm)
 
@@ -160,7 +160,7 @@ Eine Einmaleinladung für einen neuen Client erzeugst du mit:
 sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --approve-device "Gerät"
 ```
 
-Der [MediaServer-Beta-3-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.3) enthält Windows x64 und Debian12 amd64. Weitere aktualisierte Linux-DEBs folgen nach ihrer Einzelprüfung. Der [Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.2) und frühere [Beta-1-Pakete](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.1) bleiben verfügbar.
+Der [MediaServer-Beta-3-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.3) enthält Windows x64, Ubuntu 26.04 amd64 sowie Debian 12 und Debian 13 amd64. Weitere aktualisierte Linux-DEBs folgen nach ihrer Einzelprüfung. Der [Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.2) und frühere [Beta-1-Pakete](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.1) bleiben verfügbar.
 
 ### Pakete aktualisieren (Ubuntu und Debian)
 

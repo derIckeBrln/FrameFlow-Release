@@ -4,41 +4,41 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: trixie
 Components: main
-Date: Fri, 18 Dec 2026 14:51:30 +0000
+Date: Fri, 18 Dec 2026 22:54:45 +0000
 Label: FrameFlow
 Origin: FrameFlow
 Suite: trixie
 MD5Sum:
- e96ccb0d5e8deaa50a784b28d25c5a5a              829 main/binary-amd64/Packages
- 45beea83b5f4c60e701a5f0016fafcd4              535 main/binary-amd64/Packages.gz
+ d17d3cd08f81cdab42464487d116ff24              861 main/binary-amd64/Packages
+ d87d92efdf13503f2c532b9915df5d70              560 main/binary-amd64/Packages.gz
  5bd34b851148a17ebeda6f243e04e26e              829 main/binary-arm64/Packages
  bb18fc55baa60a5b232e83a64d0bc1be              538 main/binary-arm64/Packages.gz
 SHA1:
- e6f0a741430ebfece4ef68fe863232a3b6f07c27              829 main/binary-amd64/Packages
- dbf96aa812f7dd42d451950cf20aa09199d7f41b              535 main/binary-amd64/Packages.gz
+ e8f2c07ae00a54b305dc5fc1f52ff31e248b1d1b              861 main/binary-amd64/Packages
+ 43947d9408dbc17144a99923ce567cbe57cd44b1              560 main/binary-amd64/Packages.gz
  415c14598dbbfa139755986871d3c3813f83d2f8              829 main/binary-arm64/Packages
  75056c2225aad3481cd01f9e7e7270baac30b02f              538 main/binary-arm64/Packages.gz
 SHA256:
- 899bafa4485cf48f1d6a301354d8fa0de958d17a61b839b3bfd9d50d2310d1c0              829 main/binary-amd64/Packages
- f4d46cf3ad86d3f27e808ba92ea781fd8976d7e6139bf9d0efabb6c353e3ccb7              535 main/binary-amd64/Packages.gz
+ b07476781ad9a378537fbee402904cb3c510f6d51f66f6f8bdace48006826a61              861 main/binary-amd64/Packages
+ 0d53028cfe1d30012ae758e5541b010680746846181d9f7021f2565c9ac7df05              560 main/binary-amd64/Packages.gz
  d1f06588d9f14d20a6e101457ea3b2a0d6ea49d630ca1cd3eecb9b2d041ce407              829 main/binary-arm64/Packages
  356bc58104284f6ec1cc4bb308f7b5c6224c45d1c6ffacce2cc8169385903918              538 main/binary-arm64/Packages.gz
 SHA512:
- 76a5362dfdc1408f20325738f340469e0307b84940eebf3206704027246fc0bda0357e13777d5929c969064d2e31d4ad817a4757c03c8abf625d6ae782fea631              829 main/binary-amd64/Packages
- 2a14509efb1f51cfcdccdb41b8426ebe98a03bc1373ac27d04d6f18198ed8324f2511f73325e170a0a0791ed9365cfb23b8cdf0a8a17ea91e0b9b993c9c6ee8a              535 main/binary-amd64/Packages.gz
+ affe900a58b8687b4301f6e76b5cbca02d2cbd471d4537182e7092f972f7ff7664070d3431305c402ccd9a0dcc09a74aa6bdc81b03c4d7962b77668acc88c1b3              861 main/binary-amd64/Packages
+ 1a2c06975e474a414c044ea3474df5757e24951a6711427998377f9eccdab64af1eda23cd13f0670d36feebf9592887b8cc19a6246125a868e43f83d6f4841c7              560 main/binary-amd64/Packages.gz
  19267c96fdaa477d0167a4ccdd618b8983ea506bcbc097c2b7c4ca9b664546821d4f59f9c4657e5e11ae0358c7c80dc2f3aeb50006b31e857e102535562fec04              829 main/binary-arm64/Packages
  856d552a8d673776f244e30d3c1fb7af877b6c6767b951d9642315713d908be61da1f74170da967f0a5f5daa6d19aeb6159d62bfbfed14946217010fb18662b7              538 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEcunUyfoWwfZbEv+RiGDCyKLXg8gFAmslSHIACgkQiGDCyKLX
-g8jOXAv+OCk2KST3Kxd7zDMJWBmdseTD+wZsKKGxnuFWHsRGDFbgTvjFsjbAeFdM
-vsTa6icOUspfxj//kXhto/9KXIGz2qLjxrfm/kbm4NJssLrMKglk6LfRhvaUcKwq
-OST5z7ehJYrCUDSdL5OwwxkTCsrHBl+pAX30wemdTvkAUr86cnK3MbEcPdLaOkz2
-qt8io9vepX4RWtEezH5Bx8XAYUI4X/OQWaKpDxYJb8X45RXgQzyQ6IIgMV87Sup3
-oJcTjUu6eAgWrV5SoQUHXjn6ZBC4kZjNmMtvUjmTxWwcnlX/C0ah0E/jMg9kUAEY
-JJXemgXtnAz423RkKaUMmz1/iapgxj/+/W8zqJreSK69koT/C9T2+7MnACzgG6qL
-yVzQFeTds21+t7/C7ZFJFfOaem+0rUzUKIzQvdbTD1N6yDn/Bph/lBkTHu2SUKzk
-R7FSRdQO6Pv9H7CRqaJDeihGoyeKJQ+SFv0qBpZaoRqyE8ZtnwuxmYvAZDPDnLYB
-YTNTqiAf
-=kuUX
+iQGzBAEBCgAdFiEEcunUyfoWwfZbEv+RiGDCyKLXg8gFAmslubUACgkQiGDCyKLX
+g8h8igv+IG6/0aHXHPqg8R0VCsUEA71CNWfA4x5LJVOQdzjO9XzCBdT0FVvO8TFx
+ep+kuK5uktC9bl+Z3iggC2hP5nb8KHfzhuVqblLVO0tUS1Y0bqn2v2QTuLWP2uXq
+rEJ3C0YGuJ1/kCKGHvODmAOBrTM4T2LQdcTkPHD8b0+qbunoSRxuiJQYAuYOY2jo
+V9lclSGGCHLYwJGrvIPOab71Rv/SKKEr5HvCo7rQkM9q82JUXskAhLKX8N2qgeJ0
+tj/1IR33TiiGl68A/NvV3hY2iQIXcfXRRYLjrAncSiZy6JZUyF8wRLFG5kMGLIJr
+9sN732c8+sSgRmR+8jRX9pbSBujbz4Rpr7FcuQ5DHVhLxiUp28FqBI2o+V7fg+ak
+oynQRPV5kqusdQhX8p6oET5XDXrsN74BOeaXB2SquwZNyRGypkDqP9SNmHt37hgF
+ztc4KhQ2C4HykQl/5ZofMcUQ0m0vDdqLmsjVQfEnDAdlasmsOAmMc30GZEUm/xpf
+OR8qJDHo
+=NsqQ
 -----END PGP SIGNATURE-----
