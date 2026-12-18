@@ -6,7 +6,7 @@
 
 FrameFlow für native Installationen liest den öffentlichen Release-Index `releases.json` und bietet bei Bedarf den passenden Download an. Ein Flatpak bezieht Updates über seine konfigurierte Flatpak-Quelle. Installierte Android-APKs können über ein neueres, kompatibel signiertes Paket aktualisiert werden.
 
-Der Release-Index verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Der [FrameFlow-Beta-1-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.1) enthält Ubuntu 26.04 amd64 und arm64, Android ARM64, Windows x64 und Flatpak x86_64. Für macOS bleibt Alpha4 im Updatekanal, bis ein neuer geprüfter Build vorliegt.
+Der Release-Index verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Der [FrameFlow-Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.2) enthält zunächst Android ARM64. Weitere Plattformen folgen nach ihrer jeweiligen Paketprüfung. Für Ubuntu und Windows bleibt der [Beta-1-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.1) vorerst verfügbar, für Flatpak die korrigierte Beta-1-Paketrevision 1 und für macOS Alpha4.
 
 ## Offline-Kartenpakete
 
@@ -173,7 +173,7 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 ## Android ARM64
 
-[FrameFlow 0.5.0-beta.1 für Android herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.1/FrameFlow-0.5.0-beta.1-android-arm64.apk). Android 9 oder neuer, Paket-ID `io.github.frameflow.app`. Die APK hat VersionCode 505 und ist mit dem dauerhaften FrameFlow-Release-Schlüssel signiert. Bei der manuellen Installation verlangt Android gegebenenfalls die Freigabe für diese Installationsquelle. Weitere kompatibel signierte Versionen können als Update installiert werden. Eine ältere Test-APK mit abweichender Signatur erfordert eine getrennte Migration der Benutzerdaten. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim [Beta-1-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.1).
+[FrameFlow 0.5.0-beta.2 für Android herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.2/FrameFlow-0.5.0-beta.2-android-arm64.apk). Android 9 oder neuer, Paket-ID `io.github.frameflow.app`. Die APK hat VersionCode 506 und ist mit dem dauerhaften FrameFlow-Release-Schlüssel signiert. Bei der manuellen Installation verlangt Android gegebenenfalls die Freigabe für diese Installationsquelle. Weitere kompatibel signierte Versionen können als Update installiert werden. Eine ältere Test-APK mit abweichender Signatur erfordert eine getrennte Migration der Benutzerdaten. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim [Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.2).
 
 ## Windows x64
 

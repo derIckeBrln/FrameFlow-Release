@@ -12,9 +12,9 @@
       "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.1/frameflow_0.5.0.beta.1-1_arm64.deb"
     },
     "android-arm64": {
-      "sequence": 505,
-      "version": "0.5.0-beta.1",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.1/FrameFlow-0.5.0-beta.1-android-arm64.apk"
+      "sequence": 506,
+      "version": "0.5.0-beta.2",
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.2/FrameFlow-0.5.0-beta.2-android-arm64.apk"
     },
     "macos-arm64": {
       "sequence": 504,
