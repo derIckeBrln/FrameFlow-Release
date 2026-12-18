@@ -47,6 +47,26 @@ FrameFlow-MediaServer:
 sudo apt install frameflow-media-server
 ```
 
+## Ubuntu 24.04 LTS (FrameFlow-Relay)
+
+FrameFlow-Relay ist auch für amd64 und arm64 unter Ubuntu 24.04 verfügbar. Eine vorhandene manuelle Relay-Installation kann auf das APT-Paket migriert werden. Die [Relay-Installationsanleitung](https://github.com/derIckeBrln/FrameFlow-Relay/blob/main/deploy/INSTALL.md) beschreibt den sicheren Wechsel von der alten lokalen systemd-Unit.
+
+```sh
+sudo apt update
+sudo apt install -y ca-certificates curl
+
+frameflow_download="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Ubuntu24.sources -o "$frameflow_download/frameflow.sources"
+sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$frameflow_download"
+sudo apt update
+sudo apt install frameflow-relay
+```
+
+[FrameFlow-Relay 0.1.0-alpha.5](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/relay-v0.1.0-alpha.5) enthält zusätzlich die Windows- und macOS-ZIPs.
+
 ## Debian 12 und Debian 13 (MediaServer)
 
 Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64.

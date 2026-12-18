@@ -1,0 +1,18 @@
+Package: frameflow-relay
+Version: 0.1.0~alpha.5-1
+Architecture: amd64
+Maintainer: Thomas <thomas@localhost>
+Depends: init-system-helpers
+Filename: pool/main/frameflow-noble/frameflow-relay_0.1.0.alpha.5-1_amd64.deb
+Size: 2335200
+MD5sum: f4578e48d9e2539e63160406a9a14531
+SHA1: 7fe5b30d99c5ba930796343f8ce5ca326fecc7a0
+SHA256: d7d5674f8fd27e12c6190ab24160cd5d8c88cb7be1da899576c7c38908a50e32
+Section: net
+Priority: optional
+Homepage: https://github.com/derIckeBrln/FrameFlow-Relay
+Description: FrameFlow relay server and embedded phone loader
+ Relays encrypted controller and multiplayer traffic between FrameFlow and
+ phones, and optionally forwards opaque TLS streams between authorized media
+ servers and clients. The service listens locally by default and uses a
+ separate reverse proxy for HTTPS access.
