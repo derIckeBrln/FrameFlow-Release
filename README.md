@@ -185,7 +185,7 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 ## Steam Deck und Flatpak auf Linux
 
-[FrameFlow.flatpakref](https://derickebrln.github.io/FrameFlow-Release/FrameFlow.flatpakref) installiert die App und richtet den signierten Updatekanal ein. FrameFlow 0.5.0-beta.1 steht darüber bereit; das [signierte x86_64-Bundle](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.1/FrameFlow-0.5.0-beta.1-x86_64.flatpak) ist ebenfalls verfügbar. Die App-ID bleibt `io.github.frameflow.FrameFlow`, der Branch heißt `master`. Aktualisierungen laufen anschließend über Flatpak oder die eingebaute Updatefunktion. Der öffentliche Schlüssel hat den Fingerabdruck `9199 EDB4 040C 30DE C3B0 ADDB 8E92 0F45 333A B687`.
+[FrameFlow.flatpakref](https://derickebrln.github.io/FrameFlow-Release/FrameFlow.flatpakref) installiert die App und richtet den signierten Updatekanal ein. FrameFlow 0.5.0-beta.1 mit Flatpak-Paketrevision 1 steht darüber bereit; das [korrigierte signierte x86_64-Bundle](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.1-flatpak.1/FrameFlow-0.5.0-beta.1-flatpak.1-x86_64.flatpak) ist ebenfalls verfügbar. Diese Paketrevision korrigiert den Start mit installierter Debug-Erweiterung auf dem Steam Deck; die Anwendung selbst bleibt Beta 1. Die App-ID bleibt `io.github.frameflow.FrameFlow`, der Branch heißt `master`. Aktualisierungen laufen anschließend über Flatpak oder die eingebaute Updatefunktion. Der öffentliche Schlüssel hat den Fingerabdruck `9199 EDB4 040C 30DE C3B0 ADDB 8E92 0F45 333A B687`.
 
 Die KDE-Laufzeit kommt separat von Flathub. Die genauen Quellarchive der mitgelieferten Flatpak-Bibliotheken stehen beim zugehörigen Release.
 
