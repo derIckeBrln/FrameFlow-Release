@@ -2,9 +2,9 @@
   "schema": 1,
   "frameflow": {
     "ubuntu-26.04-x86_64": {
-      "sequence": 505,
-      "version": "0.5.0-beta.1",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.1/frameflow_0.5.0.beta.1-1_amd64.deb"
+      "sequence": 506,
+      "version": "0.5.0-beta.2",
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.2/frameflow_0.5.0.beta.2-1_amd64.deb"
     },
     "ubuntu-26.04-arm64": {
       "sequence": 505,
@@ -22,9 +22,9 @@
       "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg"
     },
     "windows-x86_64": {
-      "sequence": 505,
-      "version": "0.5.0-beta.1",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.1/FrameFlow-0.5.0-beta.1-windows-x64.zip"
+      "sequence": 506,
+      "version": "0.5.0-beta.2",
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.2/FrameFlow-0.5.0-beta.2-windows-x64.zip"
     }
   }
 }
