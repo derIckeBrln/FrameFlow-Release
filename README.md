@@ -8,6 +8,15 @@ FrameFlow für native Installationen liest den öffentlichen Release-Index `rele
 
 Eine leere Plattformliste im Release-Index bedeutet, dass es derzeit für diese Plattform keinen freigegebenen Download gibt.
 
+## Offline-Kartenpakete
+
+Die Kartenpakete enthalten vollständige Weltkartenstufen und werden über die FrameFlow-Einstellungen heruntergeladen.
+
+- [Relief und Satellit, Stufen 5–8 (GeoTiles v1.0.0)](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/geotiles-v1.0.0)
+- [Relief, Basisstufe 4 (GeoTiles v1.1.0)](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/geotiles-v1.1.0)
+
+Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweiligen Releases enthalten Manifeste, SHA-256-Prüfsummen und `LICENSES.md` mit den Herkunfts- und Nutzungsbedingungen. Bildquelle: MODIS / NASA Earth Observatory, NASA Global Imagery Browse Services (GIBS), Teil von NASA ESDIS. Hier gelten die [NASA-GIBS-Nutzungshinweise](https://nasa-gibs.github.io/gibs-api-docs/#data-use-guidance-and-acknowledgements) sowie die in den Release-Lizenzdateien angegebenen Bedingungen.
+
 ## Ubuntu 26.04
 
 Die signierte APT-Quelle enthält FrameFlow für amd64 und arm64, FrameFlow-Relay für amd64 und arm64 sowie MediaServer für amd64.
