@@ -78,7 +78,7 @@ sudo apt install frameflow-relay
 
 ## Debian 12 und Debian 13 (MediaServer)
 
-Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Beta 1 ist bereits für amd64 verfügbar. Für arm64 bleibt bis zur Beta-Freigabe Alpha3 im APT-Kanal, der automatisch das passende Paket wählt.
+Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Beta 1 ist für amd64 und arm64 verfügbar. Die APT-Quelle wählt automatisch das passende Paket.
 
 ### Debian 12 (bookworm)
 
