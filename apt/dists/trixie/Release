@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Fri, 18 Dec 2026 00:14:43 +0000
+Label: FrameFlow
+Origin: FrameFlow
+Suite: trixie
+MD5Sum:
+ b95b735d9d725ab6d2d52214876712a4              722 main/binary-amd64/Packages
+ 2faa51f087562c8cc6f814ce5f3cfe64              489 main/binary-amd64/Packages.gz
+SHA1:
+ 9e60da1c51901f43f2756af021d105f09632c6c6              722 main/binary-amd64/Packages
+ 8dcffb552160366b75acb4a98635f62ce450d0b6              489 main/binary-amd64/Packages.gz
+SHA256:
+ 9546c7d6727763777de34e1f750741689b8a6ac6db7342a3bd2090809f6244f3              722 main/binary-amd64/Packages
+ 738f9f2665a9380428e6d3f15b65b5c02255438631eb4ff406ae1940fd18c57a              489 main/binary-amd64/Packages.gz
+SHA512:
+ 1098f516ec16bbe2b34865f47056730401d8555bcad78e093674cddec7e367141af312a1358908816ff682f04e8c63eb2782df72d0ec7a0d2503233243e516d4              722 main/binary-amd64/Packages
+ aa723f48252fcbf4aa259794196dbd0ebbf885014312c4c54426d6b6495afbcc292f5cab7dbd69c04c527e5472828d41413014240a1a5492fd7cc11074c8fe2e              489 main/binary-amd64/Packages.gz

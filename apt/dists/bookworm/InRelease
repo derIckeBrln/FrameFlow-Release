@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: bookworm
+Components: main
+Date: Fri, 18 Dec 2026 00:14:42 +0000
+Label: FrameFlow
+Origin: FrameFlow
+Suite: bookworm
+MD5Sum:
+ 3d6d4f3ca5f94f6089a86a8f7ac6ed10              721 main/binary-amd64/Packages
+ 3f5071760f63138a754a3c33a965393c              481 main/binary-amd64/Packages.gz
+SHA1:
+ 3540ebe6d06bb20ab19b9eba856996e30b3b4bc5              721 main/binary-amd64/Packages
+ a1754ea225f386a91ded6a30805b4bfbb0c6e9ed              481 main/binary-amd64/Packages.gz
+SHA256:
+ 809e1a3453faafbf1bd3eed8c8eb34928e1d69f65da7cc18ff1affa033612813              721 main/binary-amd64/Packages
+ 875e1658ed350e26e5d35bcc5c64df7ca6964933d764a071a660222cda96c940              481 main/binary-amd64/Packages.gz
+SHA512:
+ dd168750a239f33458d17d49c91c424bf6b327698d67933c5ee137bf32a856b334b0f376bfe7d7eb516d54f707dfecb42774944e7939daac0d4cc5d5360b8d42              721 main/binary-amd64/Packages
+ d63657ca84941c79d8cda39274d30058111866352421c674bc833c3f047dacfa49b17f7980e8845a9fc382a8d000c078e8fbd606a83544425e7213846eaa1fdd              481 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEcunUyfoWwfZbEv+RiGDCyKLXg8gFAmskevIACgkQiGDCyKLX
+g8gFawv/Ub/jCmAkZ1LvBwTWZFHHz1lUE0pnsK2C2qmqmDxjgQANKKSg+uad17DG
+Kbzc4VKMhP8STpb0HUc4RXF5zBtAAFlnRrGdKNsAzBvQjfVRlzY0RP24XAYgXdSq
+8057q7ki6ff2wVnmh+52w8toojvBRKsmRE92C7su0VrruwNeJOjSMp64t1yZZ68i
+355aMRZrw8vlb3r64ony+IK0VbS80k227xohl2dz4aX3ZIGygAJti6nwkRzAsgKw
+aM3qn10H7a5NrILRZgQkOK/+UF8rdgM1hfyeHcu1rjPqPd4/h7p7N+mf3B82G+rj
+9333vdpeAJ07vR8ADcXueJ79e9nei/1pL7kvprvyGbn0v/jFrSIqA6vpPygc23M1
+pqbDt8dNq54N4lX+FP1kgZb7PHwh2YC516Tj0FbI3ziyAxxb7KiHgxr2k822xrDc
+got/emNNiUk2nOstDWhkEox3gaPn/zzwCnhflTh9CnsKDoWnA0JnLGtGBYHDh9k4
+7lO43mev
+=Lkzo
+-----END PGP SIGNATURE-----
