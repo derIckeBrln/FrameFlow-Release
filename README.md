@@ -74,7 +74,7 @@ sudo apt update
 sudo apt install frameflow-relay
 ```
 
-[FrameFlow-Relay 0.1.0-beta.1](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/relay-v0.1.0-beta.1) enthält zusätzlich die Windows- und macOS-ZIPs sowie Linux-Archive und die Prüfsummen.
+[FrameFlow-Relay 0.1.0-beta.2](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/relay-v0.1.0-beta.2) enthält zusätzlich die Windows- und macOS-ZIPs sowie Linux-Archive und die Prüfsummen.
 
 ## Debian 12 und Debian 13 (MediaServer)
 
