@@ -1,36 +1,44 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Architectures: amd64
+Architectures: amd64 arm64
 Codename: bookworm
 Components: main
-Date: Fri, 18 Dec 2026 00:14:42 +0000
+Date: Fri, 18 Dec 2026 01:49:23 +0000
 Label: FrameFlow
 Origin: FrameFlow
 Suite: bookworm
 MD5Sum:
- 3d6d4f3ca5f94f6089a86a8f7ac6ed10              721 main/binary-amd64/Packages
- 3f5071760f63138a754a3c33a965393c              481 main/binary-amd64/Packages.gz
+ 32966d22d17a29a3cb8488f9dfe74db5              833 main/binary-amd64/Packages
+ c64e65db6d160773d15a35d5e52a2ff9              543 main/binary-amd64/Packages.gz
+ be659773bffdc7f8f4e0939a16b078f0              832 main/binary-arm64/Packages
+ 8b984718a45d6a56a9cb6a2aed478a7e              542 main/binary-arm64/Packages.gz
 SHA1:
- 3540ebe6d06bb20ab19b9eba856996e30b3b4bc5              721 main/binary-amd64/Packages
- a1754ea225f386a91ded6a30805b4bfbb0c6e9ed              481 main/binary-amd64/Packages.gz
+ 0bc1899a0e47818fb449c9e44c42b02367401153              833 main/binary-amd64/Packages
+ ed196b49339052652b8d74b4d5f756e7f528a173              543 main/binary-amd64/Packages.gz
+ 6db175e724fe207e5a4afb2f6cd4b76d101fcdaf              832 main/binary-arm64/Packages
+ 40b0f48c2da2ad68184b8b1f1ad2917f2afc800a              542 main/binary-arm64/Packages.gz
 SHA256:
- 809e1a3453faafbf1bd3eed8c8eb34928e1d69f65da7cc18ff1affa033612813              721 main/binary-amd64/Packages
- 875e1658ed350e26e5d35bcc5c64df7ca6964933d764a071a660222cda96c940              481 main/binary-amd64/Packages.gz
+ 8511a20b2cf2ba4414cebdaa638496d8f93115bdfea8a4890ab203cf104e3888              833 main/binary-amd64/Packages
+ d104aa84f1bf8ed9989084f78e6b48b3386f690f4288101c5c07e3c7cc35d705              543 main/binary-amd64/Packages.gz
+ ca26c749b75256da31ed855bdd02c3799d7e753934464efbf550c4b0fd8e76a8              832 main/binary-arm64/Packages
+ 919d17926feda8f63abb4e14e9995ccbd47ce9b107ae1135232f6e89585e9c98              542 main/binary-arm64/Packages.gz
 SHA512:
- dd168750a239f33458d17d49c91c424bf6b327698d67933c5ee137bf32a856b334b0f376bfe7d7eb516d54f707dfecb42774944e7939daac0d4cc5d5360b8d42              721 main/binary-amd64/Packages
- d63657ca84941c79d8cda39274d30058111866352421c674bc833c3f047dacfa49b17f7980e8845a9fc382a8d000c078e8fbd606a83544425e7213846eaa1fdd              481 main/binary-amd64/Packages.gz
+ 168fc1f3631500f2b3de6d14e06cc8309bad8d3086f39bd5381a6cbb29cb33281799f2b6153981e84e867fe396590b20ebe563924e286e2d80fe47aeab219146              833 main/binary-amd64/Packages
+ 55f0f8ad49eb19e0df80d8b4c995b28c60b29a11d9d0dd33c064c741303bb7310dcaa61ee80bedd73b6d53aa02e609c73f0c3519a5a92dce97485038af8ab3fe              543 main/binary-amd64/Packages.gz
+ e80f367bd7599a7f0243d630d6d3a39c10bdda19b6be483b5564c54d5fed2217412eca6e91e799672276c2b15e87bba2517d0749a219a089fe819b0bd196cf35              832 main/binary-arm64/Packages
+ a39df22ffaa42221b4a9e7cb95f33a3b54d6f5fbbe65df63c6d059da220af563efedac6535fd6b6a65607e7d0168d1673675f663e68227ee894ddf0ebc02346a              542 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEcunUyfoWwfZbEv+RiGDCyKLXg8gFAmskevIACgkQiGDCyKLX
-g8gFawv/Ub/jCmAkZ1LvBwTWZFHHz1lUE0pnsK2C2qmqmDxjgQANKKSg+uad17DG
-Kbzc4VKMhP8STpb0HUc4RXF5zBtAAFlnRrGdKNsAzBvQjfVRlzY0RP24XAYgXdSq
-8057q7ki6ff2wVnmh+52w8toojvBRKsmRE92C7su0VrruwNeJOjSMp64t1yZZ68i
-355aMRZrw8vlb3r64ony+IK0VbS80k227xohl2dz4aX3ZIGygAJti6nwkRzAsgKw
-aM3qn10H7a5NrILRZgQkOK/+UF8rdgM1hfyeHcu1rjPqPd4/h7p7N+mf3B82G+rj
-9333vdpeAJ07vR8ADcXueJ79e9nei/1pL7kvprvyGbn0v/jFrSIqA6vpPygc23M1
-pqbDt8dNq54N4lX+FP1kgZb7PHwh2YC516Tj0FbI3ziyAxxb7KiHgxr2k822xrDc
-got/emNNiUk2nOstDWhkEox3gaPn/zzwCnhflTh9CnsKDoWnA0JnLGtGBYHDh9k4
-7lO43mev
-=Lkzo
+iQGzBAEBCgAdFiEEcunUyfoWwfZbEv+RiGDCyKLXg8gFAmskkSMACgkQiGDCyKLX
+g8jcDAwAhrbxb9ndgF1aDAL9Uye48/lNGpf5XnmkJZADfxzJtcefi8xpFd6OcIYq
+FXEou8YoYcesQ0p0GXz5VHuXsUQS4NH26RFdPp+giLODkvbWdtD8gKd+b6lgXXS9
+0Qn3C+JAr0Dqt9Vdo850uu4XLo0J3teoxWAHHtApXCOhkPELJv092x+J1TfI/hBt
+UloNZusMwgVKoLn+gVVjlRKjeIPC4hOdgnmqfvEakjQXaxO7OWmGzrfhbx+6cXdB
+Y7A3K2PThTVapEKxQCAC/fcyMzo5soaldvgfWS6yp9W4itNW3mFL+teuOdi1VwcD
+rG4y7vf/TKV/fnUzg2wvfZI3MGEQnVnf+UVDda6tz+gfg4VDuc3UeU+cbyj2fo03
+a405E1+nAmJhAxPRxdp6tai1hnxHfMVDkUNNlIMlBxsvHHqFb6ttq/ke1cS1alU5
+shwZiImFsIxN3GFLfhgwf3RojHD8rky69X/+DTnv0QCCV27ibFKAE9FEyjxJAsZJ
+U9UaQZBc
+=n8e3
 -----END PGP SIGNATURE-----

@@ -2,14 +2,14 @@
   "schema": 1,
   "frameflow": {
     "ubuntu-26.04-x86_64": {
-      "sequence": 503,
-      "version": "0.5.0-alpha.3",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.3/frameflow_0.5.0.alpha.3-1_amd64.deb"
+      "sequence": 504,
+      "version": "0.5.0-alpha.4",
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/frameflow_0.5.0.alpha.4-1_amd64.deb"
     },
     "ubuntu-26.04-arm64": {
-      "sequence": 503,
-      "version": "0.5.0-alpha.3",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.3/frameflow_0.5.0.alpha.3-1_arm64.deb"
+      "sequence": 504,
+      "version": "0.5.0-alpha.4",
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/frameflow_0.5.0.alpha.4-1_arm64.deb"
     }
   }
 }

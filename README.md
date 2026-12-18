@@ -69,7 +69,7 @@ sudo apt install frameflow-relay
 
 ## Debian 12 und Debian 13 (MediaServer)
 
-Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64.
+Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Die APT-Quelle wählt automatisch das passende Paket.
 
 ### Debian 12 (bookworm)
 
@@ -108,6 +108,35 @@ Für optionale kleine Video-Varianten:
 ```sh
 sudo apt install ffmpeg
 ```
+
+### MediaServer konfigurieren und als Dienst starten
+
+Das MediaServer-Paket liefert eine Konfigurationsdatei, einen systemd-Dienst und ein separates Dienstkonto aus. Die Einrichtungsanleitung liegt lokal unter `/usr/share/doc/frameflow-media-server/INSTALL.md`.
+
+```sh
+frameflow-media-server --help-install
+frameflow-media-server --print-config
+frameflow-media-server --print-systemd
+sudoedit /etc/frameflow-media-server/config.json
+```
+
+Trage den ausdrücklich freigegebenen Medienordner und die TLS-Zertifikatsdateien ein. Originalmedien müssen für das eigene Dienstkonto ausschließlich lesbar sein. Der Dienst prüft den schreibgeschützten Medienmount beim Start. Geräteverwaltung und Varianten liegen im separaten Dienstzustand.
+
+Nach vollständiger Konfiguration prüfe und starte den Dienst.
+
+```sh
+sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --check-config
+sudo systemctl enable --now frameflow-media-server.service
+sudo systemctl status frameflow-media-server.service
+```
+
+Eine Einmaleinladung für einen neuen Client erzeugst du mit:
+
+```sh
+sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --approve-device "Gerät"
+```
+
+Der [MediaServer-Alpha-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-alpha.2) enthält auch ein Windows-x64-ZIP und die dazugehörigen Drittanbieterquellen.
 
 ### Pakete aktualisieren (Ubuntu und Debian)
 
