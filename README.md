@@ -160,7 +160,7 @@ Eine Einmaleinladung für einen neuen Client erzeugst du mit:
 sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --approve-device "Gerät"
 ```
 
-Der [MediaServer-Beta-1-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.1) enthält auch ein Windows-x64-ZIP mit den beiden lokalen Verwaltungsprogrammen und die dazugehörigen Drittanbieterquellen.
+Der [MediaServer-Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.2) enthält das aktuell geprüfte Debian12-amd64-Paket. Weitere Plattformen folgen nach Einzelprüfung. Der [MediaServer-Beta-1-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.1) enthält auch ein Windows-x64-ZIP mit den beiden lokalen Verwaltungsprogrammen und die dazugehörigen Drittanbieterquellen.
 
 ### Pakete aktualisieren (Ubuntu und Debian)
 
