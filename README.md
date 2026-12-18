@@ -1,6 +1,6 @@
 # FrameFlow Downloads
 
-Öffentliche Vorabversionen von FrameFlow, Controller-Proxy und MediaServer stehen unter [Releases](https://github.com/derIckeBrln/FrameFlow-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang.
+Öffentliche Vorabversionen von FrameFlow, FrameFlow-Relay und MediaServer stehen unter [Releases](https://github.com/derIckeBrln/FrameFlow-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang.
 
 ## Aktualisierungen
 
@@ -10,19 +10,93 @@ Eine leere Plattformliste im Release-Index bedeutet, dass es derzeit für diese 
 
 ## Ubuntu 26.04
 
-Die signierte APT-Quelle enthält FrameFlow für amd64 und arm64, den Controller-Proxy für amd64 und arm64 sowie MediaServer für amd64. Nach einmaligem Einrichten folgen Aktualisierungen über die normale Ubuntu-Paketverwaltung.
+Die signierte APT-Quelle enthält FrameFlow für amd64 und arm64, FrameFlow-Relay für amd64 und arm64 sowie MediaServer für amd64.
 
-1. [Öffentlichen APT-Schlüssel herunterladen](https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg) und als `/usr/share/keyrings/frameflow-archive-keyring.gpg` installieren.
-2. [APT-Quelldatei laden](https://derickebrln.github.io/FrameFlow-Release/FrameFlow.sources) und in `/etc/apt/sources.list.d/` ablegen.
-3. `sudo apt update` ausführen und bei Bedarf `sudo apt install frameflow`, `sudo apt install frameflow-relay` oder `sudo apt install frameflow-media-server` wählen.
+### Paketquelle einrichten
+
+```sh
+sudo apt update
+sudo apt install -y ca-certificates curl
+
+frameflow_download="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow.sources -o "$frameflow_download/frameflow.sources"
+sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$frameflow_download"
+sudo apt update
+```
+
+### Produkte installieren
+
+FrameFlow (Desktop):
+
+```sh
+sudo apt install frameflow
+```
+
+FrameFlow-Relay:
+
+```sh
+sudo apt install frameflow-relay
+```
+
+FrameFlow-MediaServer:
+
+```sh
+sudo apt install frameflow-media-server
+```
 
 ## Debian 12 und Debian 13 (MediaServer)
 
-Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64. Die APT-Quelle nutzt die gleichen öffentlichen Signierschlüssel wie Ubuntu.
+Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64.
 
-1. [Öffentlichen APT-Schlüssel herunterladen](https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg) und als `/usr/share/keyrings/frameflow-archive-keyring.gpg` installieren.
-2. Die zur Distribution passende [Debian-12-Quelldatei](https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Debian12.sources) oder [Debian-13-Quelldatei](https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Debian13.sources) in `/etc/apt/sources.list.d/` ablegen.
-3. `sudo apt update` und `sudo apt install frameflow-media-server` ausführen. Für kleine Video-Varianten ist das separate Debian-Paket `ffmpeg` erforderlich.
+### Debian 12 (bookworm)
+
+```sh
+sudo apt update
+sudo apt install -y ca-certificates curl
+
+frameflow_download="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Debian12.sources -o "$frameflow_download/frameflow.sources"
+sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$frameflow_download"
+sudo apt update
+sudo apt install frameflow-media-server
+```
+
+### Debian 13 (trixie)
+
+```sh
+sudo apt update
+sudo apt install -y ca-certificates curl
+
+frameflow_download="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Debian13.sources -o "$frameflow_download/frameflow.sources"
+sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$frameflow_download"
+sudo apt update
+sudo apt install frameflow-media-server
+```
+
+Für optionale kleine Video-Varianten:
+
+```sh
+sudo apt install ffmpeg
+```
+
+### Pakete aktualisieren (Ubuntu und Debian)
+
+```sh
+sudo apt update
+sudo apt upgrade
+```
+
+Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 8860 C2C8 A2D7 83C8`.
 
 ## Steam Deck und Flatpak auf Linux
 
