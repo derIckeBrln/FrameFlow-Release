@@ -1,14 +1,14 @@
 Package: frameflow-media-server
-Version: 0.1.0~alpha.2-1+deb12
+Version: 0.1.0~alpha.3-1+deb12
 Architecture: arm64
 Maintainer: FrameFlow <thomas@localhost>
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.4.0), libqt6websockets6 (>= 6.2.1), libstdc++6 (>= 11), qt6-websockets-abi (= 6.4.2), ca-certificates, openssl, adduser, util-linux, init-system-helpers
 Suggests: ffmpeg
-Filename: pool/main/frameflow-bookworm/frameflow-media-server_0.1.0.alpha.2-1.deb12_arm64.deb
-Size: 99948
-MD5sum: 6bca836355b1deecc00caa9fa0b85480
-SHA1: aeb5d66f90094550837c2c2142a38c4a06036cd0
-SHA256: 538fb21e6c4fcb0fcdd21d218e7833867eee368ab290a9578d597c1f990335aa
+Filename: pool/main/frameflow-bookworm/frameflow-media-server_0.1.0.alpha.3-1.deb12_arm64.deb
+Size: 104984
+MD5sum: ca15c98b213243b99b31cb464dd631e8
+SHA1: c8aedab0836d3b5c788668e29d1733e2a3847de4
+SHA256: ae01eda37cb815b06745acb5295e42a5b1f8794b4bcaab355b15c5310a7a453c
 Section: net
 Priority: optional
 Description: FrameFlow local HTTPS media server

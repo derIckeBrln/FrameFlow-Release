@@ -16,16 +16,16 @@ Description: FrameFlow photo and video gallery
  albums and controller support.
 
 Package: frameflow-media-server
-Version: 0.1.0~alpha.2-1
+Version: 0.1.0~alpha.3-1
 Architecture: amd64
 Maintainer: FrameFlow <thomas@localhost>
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.4.0), libqt6websockets6 (>= 6.6.0), libstdc++6 (>= 11), ca-certificates, openssl, adduser, util-linux, init-system-helpers
 Suggests: ffmpeg
-Filename: pool/main/frameflow/frameflow-media-server_0.1.0.alpha.2-1_amd64.deb
-Size: 118256
-MD5sum: e9a1c4a9ba8adf1b954381a26016f780
-SHA1: a1fadb902e89bfdb96fe8119c9486d243083f3ac
-SHA256: 89ecf2d296daac0cbceab6d72e5509b5b72344bcf66011336623d6a63b7fb868
+Filename: pool/main/frameflow/frameflow-media-server_0.1.0.alpha.3-1_amd64.deb
+Size: 124772
+MD5sum: a7dba7d428f9b74dbbe54f7fcf925759
+SHA1: 10e6a5a72ec4aca1c0cc10d7ea2313893151350c
+SHA256: 7a016da42948947eadeb1ea12c35b34a5299b6e05108e33886539e6dee4922a7
 Section: net
 Priority: optional
 Description: FrameFlow local HTTPS media server
