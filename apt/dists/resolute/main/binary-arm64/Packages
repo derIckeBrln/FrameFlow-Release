@@ -1,14 +1,14 @@
 Package: frameflow
-Version: 0.5.0~beta.2-1
+Version: 0.5.0~beta.3-1
 Architecture: arm64
 Maintainer: Thomas <thomas@localhost>
-Installed-Size: 18440
-Depends: libc6 (>= 2.43), libcurl4t64 (>= 7.16.2), libgcc-s1 (>= 3.0), libheif1 (>= 1.19), libnfs14 (>= 3.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6keychain1 (>= 0.13.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6websockets6 (>= 6.6.0), libsdl2-2.0-0 (>= 2.0.14), libsmb2-6 (>= 6.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), qt6-declarative-private-abi (= 6.10.2), qt6-websockets-private-abi (= 6.10.2), qml6-module-qt-labs-platform, qml6-module-qtmultimedia, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, ca-certificates, fonts-dejavu-core, libheif-plugin-libde265, libqt6sql6-sqlite, qt6-qpa-plugins, qt6-svg-plugins, qt6-wayland
-Filename: pool/main/frameflow/frameflow_0.5.0.beta.2-1_arm64.deb
-Size: 8121932
-MD5sum: 721067d8dd6e5894286995de932f3afb
-SHA1: 063d1323f3b0e203fc710e12f911abdf039cb89c
-SHA256: f862620a52bb8d4782063d1854dc2deddbc297f19b4f7bace170f834e34e66bd
+Installed-Size: 18983
+Depends: libc6 (>= 2.43), libcurl4t64 (>= 7.16.2), libgcc-s1 (>= 3.0), libheif1 (>= 1.19), libnfs14 (>= 3.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6keychain1 (>= 0.13.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6websockets6 (>= 6.6.0), libsdl2-2.0-0 (>= 2.0.14), libsmb2-6 (>= 6.2), libssh2-1t64 (>= 1.2.9), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), qt6-declarative-private-abi (= 6.10.2), qt6-websockets-private-abi (= 6.10.2), qml6-module-qt-labs-platform, qml6-module-qtmultimedia, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, ca-certificates, fonts-dejavu-core, libheif-plugin-libde265, libqt6sql6-sqlite, qt6-qpa-plugins, qt6-svg-plugins, qt6-wayland
+Filename: pool/main/frameflow/frameflow_0.5.0.beta.3-1_arm64.deb
+Size: 8267040
+MD5sum: a0504affee27167f1d6ec329fbb36714
+SHA1: 42308f034d76df9e5d1db66544a48b55002f155a
+SHA256: 40c8b108460c65ec0cf7cb81152e6b68c8bdd53bbd8e55be2c1358d3931f5b25
 Section: graphics
 Priority: optional
 Description: FrameFlow photo and video gallery
@@ -33,3 +33,4 @@ Description: FrameFlow relay server and embedded phone loader
  phones, and optionally forwards opaque TLS streams between authorized media
  servers and clients. The service listens locally by default and uses a
  separate reverse proxy for HTTPS access.
+
