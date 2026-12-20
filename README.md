@@ -82,12 +82,14 @@ PixelHain Relay **0.1.0-beta.3.3** ist für Ubuntu 24.04 LTS (Noble) und Ubuntu 
 | Ubuntu 24.04 LTS (Noble) | [PixelHain-Ubuntu24.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Ubuntu24.sources) |
 | Ubuntu 26.04 LTS (Resolute) | [PixelHain.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain.sources) |
 
-Für eine neue APT-Quelle den [PixelHain-Archivschlüssel](https://derickebrln.github.io/PixelHain-Release/pixelhain-archive-keyring.gpg) und die zur Ubuntu-Version passende Quelldatei verwenden. Der APT-Abschnitt unten enthält den Fingerabdruck. Wenn die signierte Paketquelle bereits eingerichtet ist, dieselbe Quelle weiterverwenden. Vor dem Wechsel von `frameflow-relay` Konfiguration, Umgebungsdatei und lokale systemd-Ergänzungen sichern. [Relay-Installations- und Migrationsanleitung](https://github.com/derIckeBrln/PixelHain-Relay/blob/main/deploy/INSTALL.md)
+Für eine neue APT-Quelle den [PixelHain-Archivschlüssel](https://derickebrln.github.io/PixelHain-Release/pixelhain-archive-keyring.gpg) und die zur Ubuntu-Version passende Quelldatei verwenden. Der APT-Abschnitt unten enthält den Fingerabdruck. Wenn die signierte Paketquelle bereits eingerichtet ist, dieselbe Quelle weiterverwenden. Vor dem Wechsel von `frameflow-relay` die Konfiguration, die Umgebungsdatei und lokale systemd-Ergänzungen sichern und den alten Dienst stoppen.
 
 ```sh
 sudo apt update
 sudo apt install pixelhain-relay
 ```
+
+Beim Wechsel die gesicherten Einstellungen unter `/etc/pixelhain-relay/` übernehmen und mit `pixelhain-relay -check -config /etc/pixelhain-relay/relay.conf` prüfen. Danach lässt sich der neue Dienst mit `sudo systemctl enable --now pixelhain-relay` starten. Die vollständige Anleitung `INSTALL.md` liegt im Linux-Archiv und unter `/usr/share/doc/pixelhain-relay/`.
 
 ## PixelHain MediaServer für Debian und Ubuntu
 
