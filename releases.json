@@ -4,17 +4,17 @@
     "ubuntu-26.04-x86_64": {
       "sequence": 508,
       "version": "0.5.0-beta.4",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/frameflow_0.5.0.beta.4-1_amd64.deb"
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/client-source-archive-2026-12-20/frameflow_0.5.0.beta.4-1_amd64.deb"
     },
     "ubuntu-26.04-arm64": {
       "sequence": 508,
       "version": "0.5.0-beta.4",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/frameflow_0.5.0.beta.4-1_arm64.deb"
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/client-source-archive-2026-12-20/frameflow_0.5.0.beta.4-1_arm64.deb"
     },
     "android-arm64": {
       "sequence": 508,
       "version": "0.5.0-beta.4",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-android-arm64.apk"
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-beta.4-android-arm64.apk"
     },
     "macos-arm64": {
       "sequence": 504,
@@ -24,7 +24,7 @@
     "windows-x86_64": {
       "sequence": 508,
       "version": "0.5.0-beta.4",
-      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-windows-x64.zip"
+      "url": "https://github.com/derIckeBrln/FrameFlow-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-beta.4-windows-x64.zip"
     }
   },
   "pixelhain": {
