@@ -69,3 +69,23 @@ SHA512: 58f6739ede5a8d498a6fc5637c42f186031a5bafc2ed140996c3b6d07760c80df8cdf861
 Description: PixelHain photo and video gallery
  Native photo and video slideshow with local and network media sources, offline
  albums and controller support.
+
+Package: pixelhain-media-server
+Architecture: amd64
+Version: 0.1.0~beta.4-1
+Priority: optional
+Section: net
+Maintainer: Thomas <thomas@localhost>
+Depends: libc6 (>= 2.35), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 12), libssl3t64 (>= 3.0.0), libstdc++6 (>= 12), libx11-6, libx11-xcb1, libxcb-cursor0 (>= 0.0.99), libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.12), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), ca-certificates, openssl, adduser, util-linux, init-system-helpers
+Recommends: ffmpeg
+Breaks: frameflow-media-server (<< 0.1.0~beta.4-1)
+Replaces: frameflow-media-server (<< 0.1.0~beta.4-1)
+Filename: pool/main/pixelhain-resolute/pixelhain-media-server_0.1.0.beta.4-1_amd64.deb
+Size: 69948992
+MD5sum: 06f3eb156e56cecdbb521294c1607d2f
+SHA1: d29541853e15f82f0e9a9bc4719094a273d7ed63
+SHA256: 57e644978abefd70cdbb4ae5ea71210cc1ce9a64d9a9fbd2b60127d611b2481a
+SHA512: aff68fcad3a211e6f8ada594e384242af9b14df4f8b4dcd7d40eaaff9e983526225fa8572aea032d464b8a22cc5f081123dd33d8aa5039bc95fd194511c196ef
+Homepage: https://pixelhain.initinsights.de/
+Description: PixelHain MediaServer for read-only media access
+ Read-only media catalog server with a private Qt 6.12.1 runtime.

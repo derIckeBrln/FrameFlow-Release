@@ -13,3 +13,23 @@ Section: net
 Priority: optional
 Description: FrameFlow local HTTPS media server
  Read-only catalog and revision-bound video streaming for FrameFlow clients.
+
+Package: pixelhain-media-server
+Architecture: amd64
+Version: 0.1.0~beta.4-1+deb13
+Priority: optional
+Section: net
+Maintainer: Thomas <thomas@localhost>
+Depends: libc6 (>= 2.35), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 12), libssl3t64 (>= 3.0.0), libstdc++6 (>= 12), libx11-6, libx11-xcb1, libxcb-cursor0 (>= 0.0.99), libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.12), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), ca-certificates, openssl, adduser, util-linux, init-system-helpers
+Recommends: ffmpeg
+Breaks: frameflow-media-server (<< 0.1.0~beta.4-1+deb13)
+Replaces: frameflow-media-server (<< 0.1.0~beta.4-1+deb13)
+Filename: pool/main/pixelhain-trixie/pixelhain-media-server_0.1.0.beta.4-1.deb13_amd64.deb
+Size: 69935328
+MD5sum: 3061e80a4bb0677a57f947d9343460a0
+SHA1: 1017818992f2e08db15422ddb4f744a47562367b
+SHA256: 0ddde340b8fe00607c1e742274367c5c5e12cf445e282d861e361b7fb36b5a22
+SHA512: 7bd0f5682fc976ef8dc79f4f2e3c679806b2f040dbf942a64c151147380627aeebc34ed590c180cd36217f16da77b7faceb6c1de38ae2e0650f5586c057e64f5
+Homepage: https://pixelhain.initinsights.de/
+Description: PixelHain MediaServer for read-only media access
+ Read-only media catalog server with a private Qt 6.12.1 runtime.
