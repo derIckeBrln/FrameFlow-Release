@@ -1,6 +1,29 @@
 # PixelHain Downloads
 
-Die öffentlichen Vorabversionen von PixelHain und seinen Serverkomponenten stehen unter [Releases](https://github.com/derIckeBrln/PixelHain-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang. Die bisherige Client-Ausgabe Beta 4 ist unter ihrem damaligen Paketnamen FrameFlow verfügbar. [PixelHain-Website](https://pixelhain.initinsights.de/)
+Die öffentlichen Vorabversionen von PixelHain und seinen Serverkomponenten stehen unter [Releases](https://github.com/derIckeBrln/PixelHain-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang. Frühere Pakete sind unter ihren damaligen Dateinamen verfügbar. [PixelHain-Website](https://pixelhain.initinsights.de/)
+
+## PixelHain Beta 5 installieren
+
+[PixelHain 0.5.0-beta.5](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-v0.5.0-beta.5) ist für Steam Deck und Linux x86_64 als Flatpak sowie für Ubuntu 26.04 amd64 als DEB verfügbar. Beim Release stehen die Prüfsummen und die zugehörigen Drittquellen.
+
+### Steam Deck und Linux x86_64
+
+```sh
+flatpak install --user https://derickebrln.github.io/PixelHain-Release/PixelHain.flatpakref
+```
+
+Der signierte Ref ist `io.github.pixelhain.PixelHain//master`. Beim Wechsel einer älteren FrameFlow-Installation zuerst die benötigten Profile und Einstellungen sichern. Die ältere Flatpak-ID hat ihren eigenen App-Speicher.
+
+### Ubuntu 26.04 amd64
+
+Bei einer bereits eingerichteten, auf PixelHain umgestellten APT-Quelle genügt:
+
+```sh
+sudo apt update
+sudo apt install pixelhain
+```
+
+Für eine neue Paketquelle den [öffentlichen APT-Schlüssel](https://derickebrln.github.io/PixelHain-Release/pixelhain-archive-keyring.gpg) und die [PixelHain.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain.sources) verwenden. Der Fingerabdruck des Schlüssels steht im Abschnitt zu APT. Das neue DEB kann das bisherige FrameFlow-DEB direkt ersetzen.
 
 ## Aktualisierungen
 
@@ -17,7 +40,7 @@ Die Kartenpakete enthalten vollständige Weltkartenstufen und werden über die F
 
 Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweiligen Releases enthalten Manifeste, SHA-256-Prüfsummen und `LICENSES.md` mit den Herkunfts- und Nutzungsbedingungen. Bildquelle: MODIS / NASA Earth Observatory, NASA Global Imagery Browse Services (GIBS), Teil von NASA ESDIS. Hier gelten die [NASA-GIBS-Nutzungshinweise](https://nasa-gibs.github.io/gibs-api-docs/#data-use-guidance-and-acknowledgements) sowie die in den Release-Lizenzdateien angegebenen Bedingungen.
 
-## Ubuntu 26.04
+## Bisherige Ubuntu-26.04-Pakete
 
 Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.4 für amd64 und arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.3 für amd64.
 
@@ -183,7 +206,7 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 [FrameFlow 0.5.0-alpha.4 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg). DMG öffnen und FrameFlow.app nach Programme ziehen. Alpha 4 bleibt verfügbar, bis ein neuer geprüfter Build vorliegt. Die Vorabversion ist ad-hoc signiert. Eine Apple-Developer-ID-Signatur und Notarisierung stehen noch aus; die macOS-Sicherheitseinstellungen können den Start einer solchen Vorabversion blockieren. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen im historischen Quellenarchiv. Updates werden aus dem öffentlichen Releaseindex angeboten.
 
-## Steam Deck und Flatpak auf Linux
+## Bisheriges FrameFlow-Flatpak
 
 [FrameFlow.flatpakref](https://derickebrln.github.io/PixelHain-Release/FrameFlow.flatpakref) installiert die App und richtet den signierten Updatekanal ein. FrameFlow 0.5.0-beta.4 steht darüber bereit; das [signierte x86_64-Bundle](https://github.com/derIckeBrln/PixelHain-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-x86_64.flatpak) ist ebenfalls verfügbar. Der korrigierte Mountpunkt für die optionale Debug-Erweiterung bleibt erhalten. Die App-ID bleibt `io.github.frameflow.FrameFlow`, der Branch heißt `master`. Aktualisierungen laufen anschließend über Flatpak oder die eingebaute Updatefunktion. Der öffentliche Schlüssel hat den Fingerabdruck `9199 EDB4 040C 30DE C3B0 ADDB 8E92 0F45 333A B687`.
 
