@@ -89,3 +89,25 @@ SHA512: aff68fcad3a211e6f8ada594e384242af9b14df4f8b4dcd7d40eaaff9e983526225fa857
 Homepage: https://pixelhain.initinsights.de/
 Description: PixelHain MediaServer for read-only media access
  Read-only media catalog server with a private Qt 6.12.1 runtime.
+
+Package: pixelhain-relay
+Architecture: amd64
+Version: 0.1.0~beta.3.3-1
+Priority: optional
+Section: net
+Maintainer: Thomas <thomas@localhost>
+Depends: init-system-helpers
+Breaks: frameflow-relay (<< 0.1.0~beta.3.3-1)
+Replaces: frameflow-relay (<< 0.1.0~beta.3.3-1)
+Filename: pool/main/pixelhain-resolute/pixelhain-relay_0.1.0.beta.3.3-1_amd64.deb
+Size: 2409100
+MD5sum: af3e5f2affa9ba9887364f698f90b1d1
+SHA1: 6de6d4b8941359e4413548ec1d13aa8367c23dc3
+SHA256: ae89ba5d1c3fcdfd10df7dd0376c584410b4428de9dd117ee847fd9740e9e842
+SHA512: 4b1ea016d4f3ed7c819fb305088439307223061ded144e07fbc3390a3279d249db0c84513beafcd324cac6a26eca1e17d247d3fe4471ac158746f6f33a4d490b
+Homepage: https://github.com/derIckeBrln/PixelHain-Relay
+Description: PixelHain relay server and embedded phone loader
+ Relays encrypted controller and multiplayer traffic between PixelHain and
+ phones, and optionally forwards opaque TLS streams between authorized media
+ servers and clients. The service listens locally by default and uses a
+ separate reverse proxy for HTTPS access.
