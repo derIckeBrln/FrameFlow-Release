@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://derickebrln.github.io/PixelHain-Release/apt/
+Suites: trixie
+Components: main
+Signed-By: /usr/share/keyrings/pixelhain-archive-keyring.gpg

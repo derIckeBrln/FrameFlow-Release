@@ -99,91 +99,34 @@ sudo apt install frameflow-relay
 
 [FrameFlow-Relay 0.1.0-beta.2](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/relay-v0.1.0-beta.2) enthält zusätzlich die Windows- und macOS-ZIPs sowie Linux-Archive und die Prüfsummen.
 
-## Debian 12 und Debian 13 (MediaServer)
+## PixelHain MediaServer für Debian und Ubuntu
 
-Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native MediaServer-DEBs für amd64 und arm64. Beta 3 ist auf beiden Debian-Versionen für amd64 verfügbar; für arm64 bleibt Beta 1 bis zur Freigabe der aktualisierten Pakete verfügbar. Die APT-Quelle wählt automatisch das passende Paket.
+[PixelHain MediaServer 0.1.0-beta.4](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-mediaserver-v0.1.0-beta.4) steht für Debian 13 (einschließlich OMV), Debian 12 und Ubuntu 26.04 bereit, jeweils amd64. Der Release enthält direkte DEBs, Prüfsummen und die zugehörigen Drittquellen.
 
-### Debian 12 (bookworm)
+| System | Signierte APT-Quelle |
+| --- | --- |
+| Debian 13 / OMV | [PixelHain-Debian13.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Debian13.sources) |
+| Debian 12 | [PixelHain-Debian12.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Debian12.sources) |
+| Ubuntu 26.04 | [PixelHain.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain.sources) |
 
-```sh
-sudo apt update
-sudo apt install -y ca-certificates curl
-
-download_dir="$(mktemp -d)"
-curl -fsSL https://derickebrln.github.io/PixelHain-Release/frameflow-archive-keyring.gpg -o "$download_dir/frameflow-archive-keyring.gpg"
-sudo install -Dm644 "$download_dir/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
-curl -fsSL https://derickebrln.github.io/PixelHain-Release/FrameFlow-Debian12.sources -o "$download_dir/frameflow.sources"
-sudo install -Dm644 "$download_dir/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
-rm -r -- "$download_dir"
-sudo apt update
-sudo apt install frameflow-media-server
-```
-
-### Debian 13 (trixie)
+Verwende den [öffentlichen APT-Schlüssel](https://derickebrln.github.io/PixelHain-Release/pixelhain-archive-keyring.gpg) und die zur Distribution passende Quelldatei. Bei einer bereits eingerichteten PixelHain-Quelle genügt:
 
 ```sh
 sudo apt update
-sudo apt install -y ca-certificates curl
-
-download_dir="$(mktemp -d)"
-curl -fsSL https://derickebrln.github.io/PixelHain-Release/frameflow-archive-keyring.gpg -o "$download_dir/frameflow-archive-keyring.gpg"
-sudo install -Dm644 "$download_dir/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
-curl -fsSL https://derickebrln.github.io/PixelHain-Release/FrameFlow-Debian13.sources -o "$download_dir/frameflow.sources"
-sudo install -Dm644 "$download_dir/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
-rm -r -- "$download_dir"
-sudo apt update
-sudo apt install frameflow-media-server
+sudo apt install pixelhain-media-server
 ```
 
-Für optionale kleine Video-Varianten:
+Der Dienst bleibt bis zur Einrichtung deaktiviert. Wechsle bei einer vorhandenen Installation gemäß der mitgelieferten Anleitung. Für die Erstkonfiguration liegen das CLI, die lokale Verwaltung und die Systemd-Unit unter den neuen Namen vor:
 
 ```sh
-sudo apt install ffmpeg
+pixelhain-media-server --help-install
+sudo pixelhain-media-admin --system
+sudoedit /etc/pixelhain-media-server/config.json
+sudo -u pixelhain-media-server /usr/bin/pixelhain-media-server --config /etc/pixelhain-media-server/config.json --check-config
+sudo systemctl enable --now pixelhain-media-server.service
 ```
 
-### MediaServer konfigurieren und als Dienst starten
-
-Beta 1 stellt eine lokale Verwaltungsoberfläche bereit. Im Terminal, beispielsweise auf einem Headless-Linux-System mit einer regulären SSH-Sitzung, verwendest du:
-
-```sh
-sudo frameflow-media-admin --system
-```
-
-Für eine eigene portable Konfiguration stehen Terminal- und Desktop-Oberfläche zur Verfügung:
-
-```sh
-frameflow-media-admin --config /absoluter/pfad/config.json
-frameflow-media-admin-gui --config /absoluter/pfad/config.json
-```
-
-Die Verwaltung unterstützt mehrere getrennte Medienfreigaben, Ordnerfilter, Geräteeinladungen und Widerruf. Die Programme öffnen keinen Verwaltungsport. Aktivierte Quellen stehen den gekoppelten Clients nach dem Dienstneustart zur Auswahl.
-
-Das MediaServer-Paket liefert eine Konfigurationsdatei, einen systemd-Dienst und ein separates Dienstkonto aus. Die Einrichtungsanleitung liegt lokal unter `/usr/share/doc/frameflow-media-server/INSTALL.md`.
-
-```sh
-frameflow-media-server --help-install
-frameflow-media-server --print-config
-frameflow-media-server --print-systemd
-sudoedit /etc/frameflow-media-server/config.json
-```
-
-Trage den ausdrücklich freigegebenen Medienordner und die TLS-Zertifikatsdateien ein. Originalmedien müssen für das eigene Dienstkonto ausschließlich lesbar sein. Der Dienst prüft den schreibgeschützten Medienmount beim Start. Geräteverwaltung und Varianten liegen im separaten privaten Dienstzustand. Beschreibbare Bind-Mount-Aliase auf den Medienordner, seine Unterordner oder darauf verweisende beschreibbare Zustandsordner werden ab Alpha 3 abgewiesen. Unter Windows ist ein eigens eingerichtetes Nicht-Administrator-Konto mit nachweislich ausschließlich lesenden Medien-ACLs (vorzugsweise ein schreibgeschütztes Volume) für die portable Vorabversion erforderlich. Die automatische Prüfung der effektiven Windows-Rechte ist in Arbeit.
-
-Nach vollständiger Konfiguration prüfe und starte den Dienst.
-
-```sh
-sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --check-config
-sudo systemctl enable --now frameflow-media-server.service
-sudo systemctl status frameflow-media-server.service
-```
-
-Eine Einmaleinladung für einen neuen Client erzeugst du mit:
-
-```sh
-sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --approve-device "Gerät"
-```
-
-Der [MediaServer-Beta-3-Release](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/mediaserver-v0.1.0-beta.3) enthält Windows x64, Ubuntu 26.04 amd64 sowie Debian 12 und Debian 13 amd64. Weitere aktualisierte Linux-DEBs folgen nach ihrer Einzelprüfung. Der [Beta-2-Release](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/mediaserver-v0.1.0-beta.2) und frühere [Beta-1-Pakete](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/mediaserver-v0.1.0-beta.1) bleiben verfügbar.
+Verwende nur ausdrücklich freigegebene, schreibgeschützte Medienexporte. Die lokale Einrichtungsdokumentation liegt unter `/usr/share/doc/pixelhain-media-server/INSTALL.md`. Frühere Pakete für weitere Plattformen sind über die bisherigen Release-Einträge erreichbar.
 
 ### Pakete aktualisieren (Ubuntu und Debian)
 
