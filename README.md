@@ -2,9 +2,9 @@
 
 Die öffentlichen Vorabversionen von PixelHain und seinen Serverkomponenten stehen unter [Releases](https://github.com/derIckeBrln/PixelHain-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang. Frühere Pakete sind unter ihren damaligen Dateinamen verfügbar. [PixelHain-Website](https://pixelhain.initinsights.de/)
 
-## PixelHain Beta 5 installieren
+## PixelHain Beta 6 installieren
 
-[PixelHain 0.5.0-beta.5](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-v0.5.0-beta.5) ist für Steam Deck und Linux x86_64 als Flatpak sowie für Ubuntu 26.04 amd64 als DEB verfügbar. Beim Release stehen die Prüfsummen und die zugehörigen Drittquellen.
+[PixelHain 0.5.0-beta.6](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-v0.5.0-beta.6) ist für Steam Deck und Linux x86_64 als Flatpak sowie für Ubuntu 26.04 amd64 als DEB verfügbar. Beim Release stehen die Prüfsummen und die zugehörigen Drittquellen.
 
 ### Steam Deck und Linux x86_64
 
@@ -27,13 +27,13 @@ Für eine neue Paketquelle den [öffentlichen APT-Schlüssel](https://derickebrl
 
 ## Aktualisierungen
 
-FrameFlow für native Installationen liest den öffentlichen Release-Index `releases.json` und bietet bei Bedarf den passenden Download an. Ein Flatpak bezieht Updates über seine konfigurierte Flatpak-Quelle. Installierte Android-APKs können über ein neueres, kompatibel signiertes Paket aktualisiert werden.
+PixelHain für native Installationen liest den öffentlichen Release-Index `releases.json` und bietet bei Bedarf den passenden Download an. Ein Flatpak bezieht Updates über seine konfigurierte Flatpak-Quelle. Installierte Android-APKs können über ein neueres, kompatibel signiertes Paket aktualisiert werden.
 
-Der [Release-Index](https://derickebrln.github.io/PixelHain-Release/releases.json) verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Die neuen geprüften Client-Pakete stehen beim [FrameFlow-Beta-4-Archiv](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/client-source-archive-2026-12-20). Die originalen Drittanbieter-Quellarchive älterer Client-Pakete sind im [historischen Quellenarchiv](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/client-source-archive-2026-12-20) verfügbar. Dort stehen auch die jeweiligen SHA-256-Prüfsummen und die Zuordnung zu den veröffentlichten Binärpaketen. Quellanfragen können über den [öffentlichen Issue-Tracker](https://github.com/derIckeBrln/PixelHain-Release/issues/new) gestellt werden.
+Der [Release-Index](https://derickebrln.github.io/PixelHain-Release/releases.json) verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Die originalen Drittanbieter-Quellarchive älterer Client-Pakete sind im [historischen Quellenarchiv](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/client-source-archive-2026-12-20) verfügbar. Dort stehen auch die jeweiligen SHA-256-Prüfsummen und die Zuordnung zu den veröffentlichten Binärpaketen. Quellanfragen können über den [öffentlichen Issue-Tracker](https://github.com/derIckeBrln/PixelHain-Release/issues/new) gestellt werden.
 
 ## Offline-Kartenpakete
 
-Die Kartenpakete enthalten vollständige Weltkartenstufen und werden über die FrameFlow-Einstellungen heruntergeladen.
+Die Kartenpakete enthalten vollständige Weltkartenstufen und werden über die PixelHain-Einstellungen heruntergeladen.
 
 - [Relief und Satellit, Stufen 5–8 (GeoTiles v1.0.0)](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/geotiles-v1.0.0)
 - [Relief, Basisstufe 4 (GeoTiles v1.1.0)](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/geotiles-v1.1.0)
