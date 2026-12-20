@@ -6,7 +6,7 @@
 
 FrameFlow für native Installationen liest den öffentlichen Release-Index `releases.json` und bietet bei Bedarf den passenden Download an. Ein Flatpak bezieht Updates über seine konfigurierte Flatpak-Quelle. Installierte Android-APKs können über ein neueres, kompatibel signiertes Paket aktualisiert werden.
 
-Der Release-Index verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Der [FrameFlow-Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.2) enthält Android ARM64, Windows x64, Ubuntu 26.04 amd64/arm64 und das signierte x86_64-Flatpak. Für macOS bleibt Alpha4 verfügbar.
+Der [Release-Index](https://derickebrln.github.io/FrameFlow-Release/releases.json) verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Die neuen geprüften Client-Pakete stehen beim [FrameFlow-Beta-4-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.4). Die originalen Drittanbieter-Quellarchive älterer Client-Pakete sind im [historischen Quellenarchiv](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/client-source-archive-2026-12-20) verfügbar. Dort stehen auch die jeweiligen SHA-256-Prüfsummen und die Zuordnung zu den veröffentlichten Binärpaketen. Quellanfragen können über den [öffentlichen Issue-Tracker](https://github.com/derIckeBrln/FrameFlow-Release/issues/new) gestellt werden.
 
 ## Offline-Kartenpakete
 
@@ -19,7 +19,7 @@ Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweilig
 
 ## Ubuntu 26.04
 
-Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.2 für amd64 und arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.3 für amd64.
+Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.4 für amd64 und arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.3 für amd64.
 
 ### Paketquelle einrichten
 
@@ -173,19 +173,19 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 ## Android ARM64
 
-[FrameFlow 0.5.0-beta.2 für Android herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.2/FrameFlow-0.5.0-beta.2-android-arm64.apk). Android 9 oder neuer, Paket-ID `io.github.frameflow.app`. Die APK hat VersionCode 506 und ist mit dem dauerhaften FrameFlow-Release-Schlüssel signiert. Bei der manuellen Installation verlangt Android gegebenenfalls die Freigabe für diese Installationsquelle. Weitere kompatibel signierte Versionen können als Update installiert werden. Eine ältere Test-APK mit abweichender Signatur erfordert eine getrennte Migration der Benutzerdaten. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim [Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.2).
+[FrameFlow 0.5.0-beta.4 für Android herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-android-arm64.apk). Android 9 oder neuer, Paket-ID `io.github.frameflow.app`. Die APK hat VersionCode 508 und ist mit dem dauerhaften FrameFlow-Release-Schlüssel signiert. Bei der manuellen Installation verlangt Android gegebenenfalls die Freigabe für diese Installationsquelle. Weitere kompatibel signierte Versionen können als Update installiert werden. Eine ältere Test-APK mit abweichender Signatur erfordert eine getrennte Migration der Benutzerdaten. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim jeweiligen Release.
 
 ## Windows x64
 
-[FrameFlow 0.5.0-beta.2 für Windows x64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.2/FrameFlow-0.5.0-beta.2-windows-x64.zip). Das ZIP vollständig in einen eigenen Ordner entpacken und `frameflow.exe` starten. Die mitgelieferten DLLs und Plugins bleiben im selben Paketordner. Die App bietet Updates über den öffentlichen Releaseindex an. Die portable Vorabversion mit SDL2-Unterstützung wurde unter Wine geprüft; native Windows- und physische Controller-Abnahme stehen noch aus. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim Release.
+[FrameFlow 0.5.0-beta.4 für Windows x64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-windows-x64.zip). Das ZIP vollständig in einen eigenen Ordner entpacken und `frameflow.exe` starten. Die mitgelieferten DLLs und Plugins bleiben im selben Paketordner. Die App bietet Updates über den öffentlichen Releaseindex an. Die Vorabversion wurde unter Wine und in einer Windows-11-KVM geprüft: Start, Profilmigration, H.264-Pixel/Seek, TLS, injizierte SDL-Eingabe und HEIF. Die physische Geräteabnahme steht aus. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim jeweiligen Release.
 
 ## macOS (Apple Silicon)
 
-[FrameFlow 0.5.0-alpha.4 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-alpha.4/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg). Alpha4 bleibt verfügbar, bis ein geprüfter Beta-Build vorliegt. Der Beta-Build konnte wegen des GitHub-Actions-Billing-Limits nicht ausgeführt werden. DMG öffnen und FrameFlow.app nach Programme ziehen. Die Vorabversion ist ad-hoc signiert. Eine Apple-Developer-ID-Signatur und Notarisierung stehen noch aus; die macOS-Sicherheitseinstellungen können den Start einer solchen Vorabversion blockieren. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim Release. Updates werden aus dem öffentlichen Releaseindex angeboten.
+[FrameFlow 0.5.0-alpha.4 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg). DMG öffnen und FrameFlow.app nach Programme ziehen. Alpha 4 bleibt verfügbar, bis ein neuer geprüfter Build vorliegt. Die Vorabversion ist ad-hoc signiert. Eine Apple-Developer-ID-Signatur und Notarisierung stehen noch aus; die macOS-Sicherheitseinstellungen können den Start einer solchen Vorabversion blockieren. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen im historischen Quellenarchiv. Updates werden aus dem öffentlichen Releaseindex angeboten.
 
 ## Steam Deck und Flatpak auf Linux
 
-[FrameFlow.flatpakref](https://derickebrln.github.io/FrameFlow-Release/FrameFlow.flatpakref) installiert die App und richtet den signierten Updatekanal ein. FrameFlow 0.5.0-beta.2 steht darüber bereit; das [signierte x86_64-Bundle](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.2/FrameFlow-0.5.0-beta.2-x86_64.flatpak) ist ebenfalls verfügbar. Der korrigierte Mountpunkt für die optionale Debug-Erweiterung bleibt erhalten. Die App-ID bleibt `io.github.frameflow.FrameFlow`, der Branch heißt `master`. Aktualisierungen laufen anschließend über Flatpak oder die eingebaute Updatefunktion. Der öffentliche Schlüssel hat den Fingerabdruck `9199 EDB4 040C 30DE C3B0 ADDB 8E92 0F45 333A B687`.
+[FrameFlow.flatpakref](https://derickebrln.github.io/FrameFlow-Release/FrameFlow.flatpakref) installiert die App und richtet den signierten Updatekanal ein. FrameFlow 0.5.0-beta.4 steht darüber bereit; das [signierte x86_64-Bundle](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-x86_64.flatpak) ist ebenfalls verfügbar. Der korrigierte Mountpunkt für die optionale Debug-Erweiterung bleibt erhalten. Die App-ID bleibt `io.github.frameflow.FrameFlow`, der Branch heißt `master`. Aktualisierungen laufen anschließend über Flatpak oder die eingebaute Updatefunktion. Der öffentliche Schlüssel hat den Fingerabdruck `9199 EDB4 040C 30DE C3B0 ADDB 8E92 0F45 333A B687`.
 
 Die KDE-Laufzeit kommt separat von Flathub. Die genauen Quellarchive der mitgelieferten Flatpak-Bibliotheken stehen beim zugehörigen Release.
 
