@@ -1,5 +1,5 @@
 Types: deb
-URIs: https://derickebrln.github.io/FrameFlow-Release/apt/
+URIs: https://derickebrln.github.io/PixelHain-Release/apt/
 Suites: noble
 Components: main
 Architectures: amd64 arm64

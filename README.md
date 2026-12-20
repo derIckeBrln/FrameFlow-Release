@@ -1,19 +1,19 @@
-# FrameFlow Downloads
+# PixelHain Downloads
 
-Öffentliche Vorabversionen von FrameFlow, FrameFlow-Relay und MediaServer stehen unter [Releases](https://github.com/derIckeBrln/FrameFlow-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang.
+Die öffentlichen Vorabversionen von PixelHain und seinen Serverkomponenten stehen unter [Releases](https://github.com/derIckeBrln/PixelHain-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang. Die bisherige Client-Ausgabe Beta 4 ist unter ihrem damaligen Paketnamen FrameFlow verfügbar. [PixelHain-Website](https://pixelhain.initinsights.de/)
 
 ## Aktualisierungen
 
 FrameFlow für native Installationen liest den öffentlichen Release-Index `releases.json` und bietet bei Bedarf den passenden Download an. Ein Flatpak bezieht Updates über seine konfigurierte Flatpak-Quelle. Installierte Android-APKs können über ein neueres, kompatibel signiertes Paket aktualisiert werden.
 
-Der [Release-Index](https://derickebrln.github.io/FrameFlow-Release/releases.json) verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Die neuen geprüften Client-Pakete stehen beim [FrameFlow-Beta-4-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/frameflow-v0.5.0-beta.4). Die originalen Drittanbieter-Quellarchive älterer Client-Pakete sind im [historischen Quellenarchiv](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/client-source-archive-2026-12-20) verfügbar. Dort stehen auch die jeweiligen SHA-256-Prüfsummen und die Zuordnung zu den veröffentlichten Binärpaketen. Quellanfragen können über den [öffentlichen Issue-Tracker](https://github.com/derIckeBrln/FrameFlow-Release/issues/new) gestellt werden.
+Der [Release-Index](https://derickebrln.github.io/PixelHain-Release/releases.json) verweist für jede Plattform auf die neueste tatsächlich freigegebene Version. Die neuen geprüften Client-Pakete stehen beim [FrameFlow-Beta-4-Release](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/frameflow-v0.5.0-beta.4). Die originalen Drittanbieter-Quellarchive älterer Client-Pakete sind im [historischen Quellenarchiv](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/client-source-archive-2026-12-20) verfügbar. Dort stehen auch die jeweiligen SHA-256-Prüfsummen und die Zuordnung zu den veröffentlichten Binärpaketen. Quellanfragen können über den [öffentlichen Issue-Tracker](https://github.com/derIckeBrln/PixelHain-Release/issues/new) gestellt werden.
 
 ## Offline-Kartenpakete
 
 Die Kartenpakete enthalten vollständige Weltkartenstufen und werden über die FrameFlow-Einstellungen heruntergeladen.
 
-- [Relief und Satellit, Stufen 5–8 (GeoTiles v1.0.0)](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/geotiles-v1.0.0)
-- [Relief, Basisstufe 4 (GeoTiles v1.1.0)](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/geotiles-v1.1.0)
+- [Relief und Satellit, Stufen 5–8 (GeoTiles v1.0.0)](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/geotiles-v1.0.0)
+- [Relief, Basisstufe 4 (GeoTiles v1.1.0)](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/geotiles-v1.1.0)
 
 Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweiligen Releases enthalten Manifeste, SHA-256-Prüfsummen und `LICENSES.md` mit den Herkunfts- und Nutzungsbedingungen. Bildquelle: MODIS / NASA Earth Observatory, NASA Global Imagery Browse Services (GIBS), Teil von NASA ESDIS. Hier gelten die [NASA-GIBS-Nutzungshinweise](https://nasa-gibs.github.io/gibs-api-docs/#data-use-guidance-and-acknowledgements) sowie die in den Release-Lizenzdateien angegebenen Bedingungen.
 
@@ -27,12 +27,12 @@ Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.4 für amd64 und arm64, F
 sudo apt update
 sudo apt install -y ca-certificates curl
 
-frameflow_download="$(mktemp -d)"
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
-sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow.sources -o "$frameflow_download/frameflow.sources"
-sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
-rm -r -- "$frameflow_download"
+download_dir="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/frameflow-archive-keyring.gpg -o "$download_dir/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$download_dir/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/FrameFlow.sources -o "$download_dir/frameflow.sources"
+sudo install -Dm644 "$download_dir/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$download_dir"
 sudo apt update
 ```
 
@@ -64,17 +64,17 @@ FrameFlow-Relay ist auch für amd64 und arm64 unter Ubuntu 24.04 verfügbar. Ein
 sudo apt update
 sudo apt install -y ca-certificates curl
 
-frameflow_download="$(mktemp -d)"
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
-sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Ubuntu24.sources -o "$frameflow_download/frameflow.sources"
-sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
-rm -r -- "$frameflow_download"
+download_dir="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/frameflow-archive-keyring.gpg -o "$download_dir/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$download_dir/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/FrameFlow-Ubuntu24.sources -o "$download_dir/frameflow.sources"
+sudo install -Dm644 "$download_dir/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$download_dir"
 sudo apt update
 sudo apt install frameflow-relay
 ```
 
-[FrameFlow-Relay 0.1.0-beta.2](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/relay-v0.1.0-beta.2) enthält zusätzlich die Windows- und macOS-ZIPs sowie Linux-Archive und die Prüfsummen.
+[FrameFlow-Relay 0.1.0-beta.2](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/relay-v0.1.0-beta.2) enthält zusätzlich die Windows- und macOS-ZIPs sowie Linux-Archive und die Prüfsummen.
 
 ## Debian 12 und Debian 13 (MediaServer)
 
@@ -86,12 +86,12 @@ Für Debian 12 LTS (bookworm) und Debian 13 (trixie) gibt es getrennte native Me
 sudo apt update
 sudo apt install -y ca-certificates curl
 
-frameflow_download="$(mktemp -d)"
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
-sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Debian12.sources -o "$frameflow_download/frameflow.sources"
-sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
-rm -r -- "$frameflow_download"
+download_dir="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/frameflow-archive-keyring.gpg -o "$download_dir/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$download_dir/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/FrameFlow-Debian12.sources -o "$download_dir/frameflow.sources"
+sudo install -Dm644 "$download_dir/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$download_dir"
 sudo apt update
 sudo apt install frameflow-media-server
 ```
@@ -102,12 +102,12 @@ sudo apt install frameflow-media-server
 sudo apt update
 sudo apt install -y ca-certificates curl
 
-frameflow_download="$(mktemp -d)"
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/frameflow-archive-keyring.gpg -o "$frameflow_download/frameflow-archive-keyring.gpg"
-sudo install -Dm644 "$frameflow_download/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
-curl -fsSL https://derickebrln.github.io/FrameFlow-Release/FrameFlow-Debian13.sources -o "$frameflow_download/frameflow.sources"
-sudo install -Dm644 "$frameflow_download/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
-rm -r -- "$frameflow_download"
+download_dir="$(mktemp -d)"
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/frameflow-archive-keyring.gpg -o "$download_dir/frameflow-archive-keyring.gpg"
+sudo install -Dm644 "$download_dir/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
+curl -fsSL https://derickebrln.github.io/PixelHain-Release/FrameFlow-Debian13.sources -o "$download_dir/frameflow.sources"
+sudo install -Dm644 "$download_dir/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
+rm -r -- "$download_dir"
 sudo apt update
 sudo apt install frameflow-media-server
 ```
@@ -160,7 +160,7 @@ Eine Einmaleinladung für einen neuen Client erzeugst du mit:
 sudo -u frameflow-media-server frameflow-media-server --config /etc/frameflow-media-server/config.json --approve-device "Gerät"
 ```
 
-Der [MediaServer-Beta-3-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.3) enthält Windows x64, Ubuntu 26.04 amd64 sowie Debian 12 und Debian 13 amd64. Weitere aktualisierte Linux-DEBs folgen nach ihrer Einzelprüfung. Der [Beta-2-Release](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.2) und frühere [Beta-1-Pakete](https://github.com/derIckeBrln/FrameFlow-Release/releases/tag/mediaserver-v0.1.0-beta.1) bleiben verfügbar.
+Der [MediaServer-Beta-3-Release](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/mediaserver-v0.1.0-beta.3) enthält Windows x64, Ubuntu 26.04 amd64 sowie Debian 12 und Debian 13 amd64. Weitere aktualisierte Linux-DEBs folgen nach ihrer Einzelprüfung. Der [Beta-2-Release](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/mediaserver-v0.1.0-beta.2) und frühere [Beta-1-Pakete](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/mediaserver-v0.1.0-beta.1) bleiben verfügbar.
 
 ### Pakete aktualisieren (Ubuntu und Debian)
 
@@ -173,26 +173,26 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 ## Android ARM64
 
-[FrameFlow 0.5.0-beta.4 für Android herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-android-arm64.apk). Android 9 oder neuer, Paket-ID `io.github.frameflow.app`. Die APK hat VersionCode 508 und ist mit dem dauerhaften FrameFlow-Release-Schlüssel signiert. Bei der manuellen Installation verlangt Android gegebenenfalls die Freigabe für diese Installationsquelle. Weitere kompatibel signierte Versionen können als Update installiert werden. Eine ältere Test-APK mit abweichender Signatur erfordert eine getrennte Migration der Benutzerdaten. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim jeweiligen Release.
+[FrameFlow 0.5.0-beta.4 für Android herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-android-arm64.apk). Android 9 oder neuer, Paket-ID `io.github.frameflow.app`. Die APK hat VersionCode 508 und ist mit dem dauerhaften PixelHain-Release-Schlüssel signiert. Bei der manuellen Installation verlangt Android gegebenenfalls die Freigabe für diese Installationsquelle. Weitere kompatibel signierte Versionen können als Update installiert werden. Eine ältere Test-APK mit abweichender Signatur erfordert eine getrennte Migration der Benutzerdaten. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim jeweiligen Release.
 
 ## Windows x64
 
-[FrameFlow 0.5.0-beta.4 für Windows x64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-windows-x64.zip). Das ZIP vollständig in einen eigenen Ordner entpacken und `frameflow.exe` starten. Die mitgelieferten DLLs und Plugins bleiben im selben Paketordner. Die App bietet Updates über den öffentlichen Releaseindex an. Die Vorabversion wurde unter Wine und in einer Windows-11-KVM geprüft: Start, Profilmigration, H.264-Pixel/Seek, TLS, injizierte SDL-Eingabe und HEIF. Die physische Geräteabnahme steht aus. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim jeweiligen Release.
+[FrameFlow 0.5.0-beta.4 für Windows x64 herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-windows-x64.zip). Das ZIP vollständig in einen eigenen Ordner entpacken und `frameflow.exe` starten. Die mitgelieferten DLLs und Plugins bleiben im selben Paketordner. Die App bietet Updates über den öffentlichen Releaseindex an. Die Vorabversion wurde unter Wine und in einer Windows-11-KVM geprüft: Start, Profilmigration, H.264-Pixel/Seek, TLS, injizierte SDL-Eingabe und HEIF. Die physische Geräteabnahme steht aus. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim jeweiligen Release.
 
 ## macOS (Apple Silicon)
 
-[FrameFlow 0.5.0-alpha.4 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg). DMG öffnen und FrameFlow.app nach Programme ziehen. Alpha 4 bleibt verfügbar, bis ein neuer geprüfter Build vorliegt. Die Vorabversion ist ad-hoc signiert. Eine Apple-Developer-ID-Signatur und Notarisierung stehen noch aus; die macOS-Sicherheitseinstellungen können den Start einer solchen Vorabversion blockieren. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen im historischen Quellenarchiv. Updates werden aus dem öffentlichen Releaseindex angeboten.
+[FrameFlow 0.5.0-alpha.4 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg). DMG öffnen und FrameFlow.app nach Programme ziehen. Alpha 4 bleibt verfügbar, bis ein neuer geprüfter Build vorliegt. Die Vorabversion ist ad-hoc signiert. Eine Apple-Developer-ID-Signatur und Notarisierung stehen noch aus; die macOS-Sicherheitseinstellungen können den Start einer solchen Vorabversion blockieren. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen im historischen Quellenarchiv. Updates werden aus dem öffentlichen Releaseindex angeboten.
 
 ## Steam Deck und Flatpak auf Linux
 
-[FrameFlow.flatpakref](https://derickebrln.github.io/FrameFlow-Release/FrameFlow.flatpakref) installiert die App und richtet den signierten Updatekanal ein. FrameFlow 0.5.0-beta.4 steht darüber bereit; das [signierte x86_64-Bundle](https://github.com/derIckeBrln/FrameFlow-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-x86_64.flatpak) ist ebenfalls verfügbar. Der korrigierte Mountpunkt für die optionale Debug-Erweiterung bleibt erhalten. Die App-ID bleibt `io.github.frameflow.FrameFlow`, der Branch heißt `master`. Aktualisierungen laufen anschließend über Flatpak oder die eingebaute Updatefunktion. Der öffentliche Schlüssel hat den Fingerabdruck `9199 EDB4 040C 30DE C3B0 ADDB 8E92 0F45 333A B687`.
+[FrameFlow.flatpakref](https://derickebrln.github.io/PixelHain-Release/FrameFlow.flatpakref) installiert die App und richtet den signierten Updatekanal ein. FrameFlow 0.5.0-beta.4 steht darüber bereit; das [signierte x86_64-Bundle](https://github.com/derIckeBrln/PixelHain-Release/releases/download/frameflow-v0.5.0-beta.4/FrameFlow-0.5.0-beta.4-x86_64.flatpak) ist ebenfalls verfügbar. Der korrigierte Mountpunkt für die optionale Debug-Erweiterung bleibt erhalten. Die App-ID bleibt `io.github.frameflow.FrameFlow`, der Branch heißt `master`. Aktualisierungen laufen anschließend über Flatpak oder die eingebaute Updatefunktion. Der öffentliche Schlüssel hat den Fingerabdruck `9199 EDB4 040C 30DE C3B0 ADDB 8E92 0F45 333A B687`.
 
 Die KDE-Laufzeit kommt separat von Flathub. Die genauen Quellarchive der mitgelieferten Flatpak-Bibliotheken stehen beim zugehörigen Release.
 
 Wenn dieselbe App schon als Einzelpaket oder aus einem lokalen Remote installiert ist, wechsle die **Benutzerinstallation** so zur öffentlichen Quelle.
 
 ```sh
-flatpak remote-add --user --if-not-exists frameflow-public https://derickebrln.github.io/FrameFlow-Release/FrameFlow.flatpakrepo
+flatpak remote-add --user --if-not-exists frameflow-public https://derickebrln.github.io/PixelHain-Release/FrameFlow.flatpakrepo
 flatpak install --user --reinstall frameflow-public io.github.frameflow.FrameFlow
 ```
 
