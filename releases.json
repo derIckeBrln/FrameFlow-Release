@@ -32,6 +32,11 @@
       "sequence": 510,
       "url": "https://github.com/derIckeBrln/PixelHain-Release/releases/download/pixelhain-v0.5.0-beta.6/pixelhain_0.5.0.beta.6-1_amd64.deb",
       "version": "0.5.0-beta.6"
+    },
+    "android-arm64": {
+      "sequence": 510,
+      "version": "0.5.0-beta.6",
+      "url": "https://github.com/derIckeBrln/PixelHain-Release/releases/download/pixelhain-v0.5.0-beta.6/PixelHain-0.5.0-beta.6-android-arm64.apk"
     }
   }
 }
