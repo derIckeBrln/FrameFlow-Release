@@ -42,7 +42,7 @@ Die Dateien entsprechen den bisherigen GeoTiles-Archiven bytegenau. Die jeweilig
 
 ## Bisherige Ubuntu-26.04-Pakete
 
-Die signierte APT-Quelle enthält FrameFlow 0.5.0-beta.4 für amd64 und arm64, FrameFlow-Relay 0.1.0-beta.2 für amd64 und arm64 sowie MediaServer 0.1.0-beta.3 für amd64.
+Die früheren Pakete FrameFlow 0.5.0-beta.4, FrameFlow Relay 0.1.0-beta.2 und FrameFlow MediaServer 0.1.0-beta.3 bleiben im Archiv verfügbar. [Aktuelles PixelHain Relay](#pixelhain-relay-für-ubuntu)
 
 ### Paketquelle einrichten
 
@@ -67,37 +67,27 @@ FrameFlow (Desktop):
 sudo apt install frameflow
 ```
 
-FrameFlow-Relay:
-
-```sh
-sudo apt install frameflow-relay
-```
-
 FrameFlow-MediaServer:
 
 ```sh
 sudo apt install frameflow-media-server
 ```
 
-## Ubuntu 24.04 LTS (FrameFlow-Relay)
+## PixelHain Relay für Ubuntu
 
-FrameFlow-Relay ist auch für amd64 und arm64 unter Ubuntu 24.04 verfügbar. Eine vorhandene manuelle Relay-Installation kann auf das APT-Paket migriert werden. Die [Relay-Installationsanleitung](https://github.com/derIckeBrln/FrameFlow-Relay/blob/main/deploy/INSTALL.md) beschreibt den sicheren Wechsel von der alten lokalen systemd-Unit.
+PixelHain Relay **0.1.0-beta.3.3** ist für Ubuntu 24.04 LTS (Noble) und Ubuntu 26.04 LTS (Resolute) auf amd64 und arm64 verfügbar. Der Release enthält auch direkte DEBs, Windows- und macOS-ZIPs, Linux-Archive und Prüfsummen. [PixelHain Relay 0.1.0-beta.3.3](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/relay-v0.1.0-beta.3.3)
+
+| System | Signierte APT-Quelle |
+| --- | --- |
+| Ubuntu 24.04 LTS (Noble) | [PixelHain-Ubuntu24.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Ubuntu24.sources) |
+| Ubuntu 26.04 LTS (Resolute) | [PixelHain.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain.sources) |
+
+Für eine neue APT-Quelle den [PixelHain-Archivschlüssel](https://derickebrln.github.io/PixelHain-Release/pixelhain-archive-keyring.gpg) und die zur Ubuntu-Version passende Quelldatei verwenden. Der APT-Abschnitt unten enthält den Fingerabdruck. Wenn die signierte Paketquelle bereits eingerichtet ist, dieselbe Quelle weiterverwenden. Vor dem Wechsel von `frameflow-relay` Konfiguration, Umgebungsdatei und lokale systemd-Ergänzungen sichern. [Relay-Installations- und Migrationsanleitung](https://github.com/derIckeBrln/PixelHain-Relay/blob/main/deploy/INSTALL.md)
 
 ```sh
 sudo apt update
-sudo apt install -y ca-certificates curl
-
-download_dir="$(mktemp -d)"
-curl -fsSL https://derickebrln.github.io/PixelHain-Release/frameflow-archive-keyring.gpg -o "$download_dir/frameflow-archive-keyring.gpg"
-sudo install -Dm644 "$download_dir/frameflow-archive-keyring.gpg" /usr/share/keyrings/frameflow-archive-keyring.gpg
-curl -fsSL https://derickebrln.github.io/PixelHain-Release/FrameFlow-Ubuntu24.sources -o "$download_dir/frameflow.sources"
-sudo install -Dm644 "$download_dir/frameflow.sources" /etc/apt/sources.list.d/frameflow.sources
-rm -r -- "$download_dir"
-sudo apt update
-sudo apt install frameflow-relay
+sudo apt install pixelhain-relay
 ```
-
-[FrameFlow-Relay 0.1.0-beta.2](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/relay-v0.1.0-beta.2) enthält zusätzlich die Windows- und macOS-ZIPs sowie Linux-Archive und die Prüfsummen.
 
 ## PixelHain MediaServer für Debian und Ubuntu
 
