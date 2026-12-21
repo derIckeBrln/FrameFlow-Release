@@ -139,7 +139,7 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 ## macOS (Apple Silicon)
 
-[FrameFlow 0.5.0-alpha.4 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-alpha.4-macos-arm64.dmg). DMG öffnen und FrameFlow.app nach Programme ziehen. Alpha 4 bleibt verfügbar, bis ein neuer geprüfter Build vorliegt. Die Vorabversion ist ad-hoc signiert. Eine Apple-Developer-ID-Signatur und Notarisierung stehen noch aus; die macOS-Sicherheitseinstellungen können den Start einer solchen Vorabversion blockieren. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen im historischen Quellenarchiv. Updates werden aus dem öffentlichen Releaseindex angeboten.
+[PixelHain 0.5.0-beta.7 für macOS ARM64 herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/pixelhain-v0.5.0-beta.7/PixelHain-0.5.0-beta.7-macos-arm64.dmg). DMG öffnen und PixelHain.app nach Programme ziehen. Das Paket ist ad-hoc signiert und nicht notarisiert; macOS kann den ersten Start blockieren. Es wurde auf einem GitHub-Actions-macOS-Runner mit Homebrew-Qt 6.12.1 gebaut und nur dort geprüft (Startprüfung, Signaturprüfung, Abhängigkeitsinventar), nicht auf echter Mac-Hardware. Die bekannten Qt-Sicherheitshinweise sind für dieses Paket zurückgestellt. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim Release. Updates werden aus dem öffentlichen Releaseindex angeboten.
 
 ## Bisheriges FrameFlow-Flatpak
 
