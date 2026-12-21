@@ -2,9 +2,9 @@
 
 Die öffentlichen Vorabversionen von PixelHain und seinen Serverkomponenten stehen unter [Releases](https://github.com/derIckeBrln/PixelHain-Release/releases). Jede Veröffentlichung nennt Quellstand, Zielsysteme, Prüfsummen und den getesteten Umfang. Frühere Pakete sind unter ihren damaligen Dateinamen verfügbar. [PixelHain-Website](https://pixelhain.initinsights.de/)
 
-## PixelHain Beta 6 installieren
+## PixelHain Beta 7 installieren
 
-[PixelHain 0.5.0-beta.6](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-v0.5.0-beta.6) ist für Steam Deck und Linux x86_64 als Flatpak sowie für Ubuntu 26.04 amd64 als DEB verfügbar. Beim Release stehen die Prüfsummen und die zugehörigen Drittquellen.
+[PixelHain 0.5.0-beta.7](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-v0.5.0-beta.7) ist für Steam Deck und Linux x86_64 als Flatpak sowie für Ubuntu 26.04 amd64 als DEB verfügbar. Beim Release stehen die Prüfsummen und die zugehörigen Drittquellen.
 
 ### Steam Deck und Linux x86_64
 
