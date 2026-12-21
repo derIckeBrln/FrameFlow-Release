@@ -55,3 +55,45 @@ Description: PixelHain relay server and embedded phone loader
  phones, and optionally forwards opaque TLS streams between authorized media
  servers and clients. The service listens locally by default and uses a
  separate reverse proxy for HTTPS access.
+
+Package: pixelhain-media-server
+Architecture: arm64
+Version: 0.5.0~beta.7-1
+Priority: optional
+Section: net
+Maintainer: Thomas <thomas@localhost>
+Depends: libc6 (>= 2.38), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libx11-6, libx11-xcb1, libxcb-cursor0 (>= 0.0.99), libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.12), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), zlib1g (>= 1:1.2.3.4), ca-certificates, openssl, adduser, util-linux, init-system-helpers
+Recommends: ffmpeg
+Breaks: frameflow-media-server (<< 0.5.0~beta.7-1)
+Replaces: frameflow-media-server (<< 0.5.0~beta.7-1)
+Filename: pool/main/pixelhain-resolute/pixelhain-media-server_0.5.0.beta.7-1_arm64.deb
+Size: 68717172
+MD5sum: f01a80848a5b985f305a5fd0e9f5a40b
+SHA1: 5060705fa3c905ce9e18fec3c6b0deb6523d1036
+SHA256: 6038e82bc09032c989ccea84e41c6e41e3e77d9a91f8b357740d7afaf3de464a
+SHA512: 516c7f4e8af5ae439505ca9cf17a8645c7654b5782dc2e6f3f32196e68b48e443b3e1ac4d1fb5ea6a38d5baf1416a9d0a3bc5df1ac1b5e1314a8bcf8f197d8fe
+Homepage: https://pixelhain.initinsights.de/
+Description: PixelHain MediaServer for read-only media access
+ Read-only media catalog server with a private Qt 6.12.1 runtime.
+
+Package: pixelhain-relay
+Architecture: arm64
+Version: 0.5.0~beta.7-1
+Priority: optional
+Section: net
+Maintainer: Thomas <thomas@localhost>
+Depends: init-system-helpers
+Breaks: frameflow-relay (<< 0.5.0~beta.7-1)
+Replaces: frameflow-relay (<< 0.5.0~beta.7-1)
+Filename: pool/main/pixelhain-resolute/pixelhain-relay_0.5.0.beta.7-1_arm64.deb
+Size: 2057928
+MD5sum: 7af30cbfaad3bdf924ad9cb6dfd9a31b
+SHA1: 77eb840705d79de91c7852ad7dc995fa267740f2
+SHA256: d526dfff3822672f2d6b16d80f9d933cda20b6e88818ba397f9aa3907a84db63
+SHA512: 4962b0178b3b7bd23a52a1d02cb892f56921b8ec262a51d15e6fb9c7b36d593da653e349e6ee17cb8301e27701abe84dedf05f1997dda5b5c9fa3af65c342bc6
+Homepage: https://github.com/derIckeBrln/PixelHain-Relay
+Description: PixelHain relay server and embedded phone loader
+ Relays encrypted controller and multiplayer traffic between PixelHain and
+ phones, and optionally forwards opaque TLS streams between authorized media
+ servers and clients. The service listens locally by default and uses a
+ separate reverse proxy for HTTPS access.

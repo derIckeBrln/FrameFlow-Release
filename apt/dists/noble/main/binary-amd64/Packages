@@ -38,3 +38,25 @@ Description: PixelHain relay server and embedded phone loader
  phones, and optionally forwards opaque TLS streams between authorized media
  servers and clients. The service listens locally by default and uses a
  separate reverse proxy for HTTPS access.
+
+Package: pixelhain-relay
+Architecture: amd64
+Version: 0.5.0~beta.7-1
+Priority: optional
+Section: net
+Maintainer: Thomas <thomas@localhost>
+Depends: init-system-helpers
+Breaks: frameflow-relay (<< 0.5.0~beta.7-1)
+Replaces: frameflow-relay (<< 0.5.0~beta.7-1)
+Filename: pool/main/pixelhain-noble/pixelhain-relay_0.5.0.beta.7-1_amd64.deb
+Size: 2409256
+MD5sum: cf3bb55b9fbbfc26e11489a94a02e1f0
+SHA1: 171e135d97bd01adc0786d70db69bdaaa42ae7d5
+SHA256: 6cff022780a3ecf7b9d1dd9875660e2d60561e482ec634fe2a2863e63264f6d0
+SHA512: 165dabb6ac6d2dcbf84146228c7a9d060617eca194e1127b7e1752f8785793a90b2729a5115c057344c3b2e328bd07c6eb471d1bad8423b056fe1090eb5efa89
+Homepage: https://github.com/derIckeBrln/PixelHain-Relay
+Description: PixelHain relay server and embedded phone loader
+ Relays encrypted controller and multiplayer traffic between PixelHain and
+ phones, and optionally forwards opaque TLS streams between authorized media
+ servers and clients. The service listens locally by default and uses a
+ separate reverse proxy for HTTPS access.

@@ -73,16 +73,18 @@ FrameFlow MediaServer:
 sudo apt install frameflow-media-server
 ```
 
-## PixelHain Relay for Ubuntu
+## PixelHain Relay for Ubuntu, Debian and Raspberry Pi OS
 
-PixelHain Relay **0.1.0-beta.3.3** is available for Ubuntu 24.04 LTS (Noble) and Ubuntu 26.04 LTS (Resolute) on amd64 and arm64. The release also contains direct DEBs, Windows and macOS ZIPs, Linux archives and checksums. [PixelHain Relay 0.1.0-beta.3.3](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/relay-v0.1.0-beta.3.3)
+PixelHain Relay **0.5.0-beta.7** is available for Ubuntu 24.04 LTS (Noble), Ubuntu 26.04 LTS (Resolute), Debian 12 (Bookworm) and Debian 13 (Trixie) on amd64 and arm64. Raspberry Pi OS is Debian-based and uses the Debian sources on arm64. The release also contains direct DEBs, Windows and macOS ZIPs, Linux archives and checksums. [PixelHain 0.5.0-beta.7 release](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-v0.5.0-beta.7) The Relay now carries the same version as the client; server and protocol are unchanged from 0.1.0-beta.3.3. The ARM64 packages were tested only under QEMU emulation, not on Raspberry Pi hardware. The Windows ARM64 and macOS builds were only inspected, not started.
 
 | System | Signed APT source |
 | --- | --- |
 | Ubuntu 24.04 LTS (Noble) | [PixelHain-Ubuntu24.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Ubuntu24.sources) |
 | Ubuntu 26.04 LTS (Resolute) | [PixelHain.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain.sources) |
+| Debian 12 (Bookworm) / Raspberry Pi OS (Debian 12 base) | [PixelHain-Debian12.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Debian12.sources) |
+| Debian 13 (Trixie) / Raspberry Pi OS (Debian 13 base) | [PixelHain-Debian13.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Debian13.sources) |
 
-For a new APT source, use the [PixelHain archive key](https://derickebrln.github.io/PixelHain-Release/pixelhain-archive-keyring.gpg) and the source file that matches your Ubuntu version. The APT section below contains the fingerprint. If the signed package source is already set up, keep using the same source. Before switching from `frameflow-relay`, back up the configuration, the environment file and local systemd additions, and stop the old service.
+For a new APT source, use the [PixelHain archive key](https://derickebrln.github.io/PixelHain-Release/pixelhain-archive-keyring.gpg) and the source file that matches your distribution. The APT section below contains the fingerprint. If the signed package source is already set up, keep using the same source. Before switching from `frameflow-relay`, back up the configuration, the environment file and local systemd additions, and stop the old service.
 
 ```sh
 sudo apt update
@@ -91,13 +93,19 @@ sudo apt install pixelhain-relay
 
 When switching, carry the backed-up settings over to `/etc/pixelhain-relay/` and verify them with `pixelhain-relay -check -config /etc/pixelhain-relay/relay.conf`. Then start the new service with `sudo systemctl enable --now pixelhain-relay`. The full guide `INSTALL.md` is part of the Linux archive and available under `/usr/share/doc/pixelhain-relay/`.
 
-## PixelHain MediaServer for Debian, Ubuntu and Windows
+## PixelHain MediaServer for Debian, Ubuntu, Windows and macOS
 
-[PixelHain MediaServer 0.1.0-beta.4](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-mediaserver-v0.1.0-beta.4) is available for Debian 13 (including OMV), Debian 12 and Ubuntu 26.04, each on amd64, and as a portable Windows x64 ZIP. The release contains direct DEBs, the ZIP, checksums and the corresponding third-party sources. The Windows ZIP is unsigned, uses unmodified Qt 6.10.2 (known Qt security advisories are deferred) and has only been tested under Wine in a limited way; see the release notes.
+[PixelHain MediaServer 0.5.0-beta.7](https://github.com/derIckeBrln/PixelHain-Release/releases/tag/pixelhain-v0.5.0-beta.7) is available for Debian 13 (including OMV), Debian 12 and Ubuntu 26.04, each on amd64 and arm64, as a portable Windows x64 ZIP and as a macOS (Apple Silicon) archive. The MediaServer now carries the same version as the client. The release contains direct DEBs, the ZIP and archive, checksums and the corresponding runtime sources. Earlier versions (0.1.0-beta.4 and older) remain available in the archive and in their own releases.
+
+- **Linux DEBs** bundle Qt 6.12.1 with the font CVE-2026-124650 fix. The ARM64 packages (Raspberry Pi OS is Debian-based) were tested only under QEMU emulation, not on Raspberry Pi or other ARM64 hardware.
+- **Windows x64** is unsigned and uses unmodified Qt 6.10.2; the known Qt security advisories are deferred for this package and not yet fixed. It was tested only under Wine, not on real Windows.
+- **macOS (Apple Silicon)** was built on a GitHub Actions runner with unmodified Qt 6.10.2 (advisories deferred), is ad-hoc signed and not notarized, and has not been tested on real Mac hardware. There is no Intel build.
+
+See the release notes for details.
 
 | System | Signed APT source |
 | --- | --- |
-| Debian 13 / OMV | [PixelHain-Debian13.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Debian13.sources) |
+| Debian 13 / OMV / Raspberry Pi OS | [PixelHain-Debian13.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Debian13.sources) |
 | Debian 12 | [PixelHain-Debian12.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain-Debian12.sources) |
 | Ubuntu 26.04 | [PixelHain.sources](https://derickebrln.github.io/PixelHain-Release/PixelHain.sources) |
 
