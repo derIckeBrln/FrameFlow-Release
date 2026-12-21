@@ -135,7 +135,7 @@ Der APT-Signaturschlüssel hat den Fingerabdruck `72E9 D4C9 FA16 C1F6 5B12 FF91 
 
 ## Windows x64
 
-[FrameFlow 0.5.0-beta.4 für Windows x64 herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/client-source-archive-2026-12-20/FrameFlow-0.5.0-beta.4-windows-x64.zip). Das ZIP vollständig in einen eigenen Ordner entpacken und `frameflow.exe` starten. Die mitgelieferten DLLs und Plugins bleiben im selben Paketordner. Die App bietet Updates über den öffentlichen Releaseindex an. Die Vorabversion wurde unter Wine und in einer Windows-11-KVM geprüft: Start, Profilmigration, H.264-Pixel/Seek, TLS, injizierte SDL-Eingabe und HEIF. Die physische Geräteabnahme steht aus. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim jeweiligen Release.
+[PixelHain 0.5.0-beta.7 für Windows x64 herunterladen](https://github.com/derIckeBrln/PixelHain-Release/releases/download/pixelhain-v0.5.0-beta.7/PixelHain-0.5.0-beta.7-windows-x64.zip). Das ZIP vollständig in einen eigenen Ordner entpacken und `pixelhain.exe` starten. Die mitgelieferten DLLs und Plugins bleiben im selben Paketordner. Die App bietet Updates über den öffentlichen Releaseindex an. Das Paket nutzt das unveränderte Qt 6.10.2; die bekannten Qt-Sicherheitshinweise (Font-Pfad, QtWebSockets) sind zurückgestellt und noch nicht behoben. Es ist unsigniert und wurde nur unter Wine geprüft: Start, Smoke-Test, H.264-Pixel/Seek, injizierte SDL-Eingabe, HEIF und Profilmigration von Beta 4. Die Prüfung auf echter Windows-Hardware steht aus. Prüfsumme und passendes Drittanbieter-Quellarchiv stehen beim Release.
 
 ## macOS (Apple Silicon)
 
